@@ -5,6 +5,7 @@ import ProductCard from '@/components/ProductCard';
 
 export default function Home() {
   const featured = PRODUCTS.filter((p) => p.editorsPick).slice(0, 6);
+  const top = PRODUCTS.filter((p) => p.featured);
   return (
     <div>
       <section className="bg-gradient-to-br from-violet-dark via-violet to-sage text-white">
@@ -39,6 +40,16 @@ export default function Home() {
             <p className="mt-1 text-sm text-ink/70">{d}</p>
           </div>
         ))}
+      </section>
+
+      <section id="top-picks" className="max-w-6xl mx-auto px-5 mt-20">
+        <div className="flex items-end justify-between mb-8">
+          <h2 className="text-3xl font-semibold">Featured</h2>
+          <Link href="/shop" className="text-sm font-medium text-sage-dark hover:underline">See all</Link>
+        </div>
+        <div className="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+          {top.map((p) => <ProductCard key={p.id} product={p} />)}
+        </div>
       </section>
 
       <section id="featured" className="max-w-6xl mx-auto px-5 mt-20">

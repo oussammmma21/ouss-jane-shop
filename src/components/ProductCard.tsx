@@ -52,7 +52,7 @@ export default function ProductCard({ product }: { product: Product }) {
             Details <ArrowRight className="w-4 h-4" />
           </Link>
           {live ? (
-            <a href={product.affiliateLink} target="_blank" rel="noopener noreferrer sponsored nofollow" className="rounded-full bg-sage hover:bg-sage-dark text-white text-sm font-semibold px-4 py-2 transition-colors">
+            <a href={product.affiliateLink} target="_blank" rel="sponsored noopener" className="rounded-full bg-sage hover:bg-sage-dark text-white text-sm font-semibold px-4 py-2 transition-colors">
               View offer
             </a>
           ) : (

@@ -14,6 +14,8 @@ export interface Product {
   group?: string;
   /** Optional product photo path under /public. */
   image?: string;
+  /** Shown in the homepage feature section. */
+  featured?: boolean;
 }
 
 export const ALIEXPRESS_GROUP = 'AliExpress picks';
@@ -22,6 +24,105 @@ export const CATEGORIES: ('All' | Category)[] = ['All', "Skincare", "Makeup", "M
 
 // Real, existing products. Links stay empty until affiliate links are provided.
 export const PRODUCTS: Product[] = [
+ {
+  "id": "skinception",
+  "brand": "Skinception",
+  "title": "Skinception",
+  "description": "Skincare range including creams, toners and facial cleansers.",
+  "category": "Skincare",
+  "affiliateLink": "https://www.skinception.com/ct/981981",
+  "editorsPick": false,
+  "featured": true,
+  "image": "/products/skinception.jpg"
+ },
+ {
+  "id": "kollagen-intensiv",
+  "brand": "Skinception",
+  "title": "Kollagen Intensiv",
+  "description": "Collagen face cream.",
+  "category": "Skincare",
+  "affiliateLink": "https://www.kollagenintensiv.com/ct/981981",
+  "editorsPick": false,
+  "featured": true,
+  "image": "/products/kollagen-intensiv.jpg"
+ },
+ {
+  "id": "dermefface-fx7",
+  "brand": "Skinception",
+  "title": "Dermefface FX7",
+  "description": "Facial cream in a pump bottle.",
+  "category": "Skincare",
+  "affiliateLink": "https://www.dermeffacefx7.com/ct/981981",
+  "editorsPick": false,
+  "featured": true,
+  "image": "/products/dermefface-fx7.jpg"
+ },
+ {
+  "id": "genf20-plus",
+  "brand": "GenF20",
+  "title": "GenF20 Plus",
+  "description": "Dietary supplement tablets.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://www.genf20.com/ct/981981",
+  "editorsPick": false,
+  "featured": true,
+  "image": "/products/genf20-plus.jpg"
+ },
+ {
+  "id": "genuinepurity-nmn",
+  "brand": "GenuinePurity",
+  "title": "Liposomal NMN",
+  "description": "Liposomal NMN longevity supplement capsules.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://www.genuinepurity.com/ct/981981",
+  "editorsPick": false,
+  "featured": true,
+  "image": "/products/genuinepurity-nmn.jpg"
+ },
+ {
+  "id": "brain-pill",
+  "brand": "Brain Pill",
+  "title": "Brain Pill",
+  "description": "Focus and energy supplement capsules.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://www.brainpill.com/ct/981981",
+  "editorsPick": false,
+  "featured": true,
+  "image": "/products/brain-pill.jpg"
+ },
+ {
+  "id": "calmlean",
+  "brand": "PrimeGENIX",
+  "title": "Calmlean",
+  "description": "Daily supplement that supports metabolism.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://www.calmlean.com/ct/981981",
+  "editorsPick": false,
+  "featured": true,
+  "image": "/products/calmlean.jpg"
+ },
+ {
+  "id": "confitrol24",
+  "brand": "Leading Edge Health",
+  "title": "Confitrol24",
+  "description": "Bladder control supplement for women.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://www.confitrol24.com/ct/981981",
+  "editorsPick": false,
+  "featured": true,
+  "image": "/products/confitrol24.jpg"
+ },
+ {
+  "id": "vigrx-plus",
+  "brand": "VigRX",
+  "title": "VigRX Plus",
+  "description": "Men's sexual health supplement.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://www.vigrxplus.com/ct/981981",
+  "editorsPick": false,
+  "featured": true,
+  "image": "/products/vigrx-plus.jpg"
+ },
  {
   "id": "cerave-moisturizing-cream",
   "brand": "CeraVe",
