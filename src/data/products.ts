@@ -300,6 +300,203 @@ export const PRODUCTS: Product[] = [
   "image": "/products/hb-provillus.jpg"
  },
  {
+  "id": "cb-prodentim",
+  "brand": "ProDentim",
+  "title": "ProDentim",
+  "description": "Oral health probiotic candy.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.prodentim.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-prodentim.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-java-burn",
+  "brand": "Java Burn",
+  "title": "Java Burn 2.0",
+  "description": "Supplement taken with coffee.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.javaburn.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-java-burn.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-gluco6",
+  "brand": "Gluco6",
+  "title": "Gluco6",
+  "description": "Blood sugar support supplement.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.gluco6.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-gluco6.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-metabo-drops",
+  "brand": "Metabo Drops",
+  "title": "Metabo Drops",
+  "description": "Liquid supplement drops.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.metabodrop.hop.clickbank.net",
+  "editorsPick": false,
+  "featured": true
+ },
+ {
+  "id": "cb-finessa",
+  "brand": "Finessa",
+  "title": "Finessa",
+  "description": "Digestive health support powder.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.finessa.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-finessa.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-ikaria-juice",
+  "brand": "Ikaria",
+  "title": "Ikaria Lean Belly Juice",
+  "description": "Superfood drink mix.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.lbjuice.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-ikaria-juice.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-joint-genesis",
+  "brand": "BIODYNAMIX",
+  "title": "Joint Genesis",
+  "description": "Joint support supplement capsules.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.jointgen.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-joint-genesis.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-phytomem-one",
+  "brand": "Phytomem",
+  "title": "Phytomem One",
+  "description": "Memory and focus support supplement.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.phytomem.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-phytomem-one.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-brain-song",
+  "brand": "The Brain Song",
+  "title": "The Brain Song",
+  "description": "Audio listening program.",
+  "category": "Gifts & Self-care",
+  "affiliateLink": "https://crislos411.brainsongx.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-brain-song.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-memory-wave",
+  "brand": "The Memory Wave",
+  "title": "The Memory Wave",
+  "description": "Audio listening program.",
+  "category": "Gifts & Self-care",
+  "affiliateLink": "https://crislos411.memoryw.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-memory-wave.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-neura",
+  "brand": "Neura",
+  "title": "Neura",
+  "description": "Memory and clarity support supplement.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.neurasupp.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-neura.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-neuroprime",
+  "brand": "NeuroPrime",
+  "title": "NeuroPrime",
+  "description": "Brain support supplement drops.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.neuroprime.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-neuroprime.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-pineal-guardian-x",
+  "brand": "Pineal Guardian",
+  "title": "Pineal Guardian X",
+  "description": "Dietary supplement drops.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.pgrdnvip.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-pineal-guardian-x.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-audifort",
+  "brand": "Audifort",
+  "title": "Audifort",
+  "description": "Hearing support supplement drops.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.audifort.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-audifort.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-igenics",
+  "brand": "iGenics",
+  "title": "iGenics",
+  "description": "Vision support supplement.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.sciencegen.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-igenics.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-visiflora",
+  "brand": "VisiFlora",
+  "title": "VisiFlora",
+  "description": "Vision support supplement.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.visiflora.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-visiflora.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-prostavive",
+  "brand": "ProstaVive",
+  "title": "ProstaVive",
+  "description": "Prostate support supplement for men.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.provive.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-prostavive.jpg",
+  "featured": true
+ },
+ {
+  "id": "cb-titanflow",
+  "brand": "Zenith Labs",
+  "title": "TitanFlow",
+  "description": "Prostate support supplement capsules for men.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://crislos411.titanflow.hop.clickbank.net",
+  "editorsPick": false,
+  "image": "/products/cb-titanflow.jpg",
+  "featured": true
+ },
+ {
   "id": "cerave-moisturizing-cream",
   "brand": "CeraVe",
   "title": "Moisturizing Cream",
@@ -1107,4 +1304,10 @@ const PLACEHOLDERS: Record<Category, string> = {
 /** Real photo if set, otherwise a clean generic category placeholder. */
 export function productImage(p: Product): string {
   return p.image ?? `/placeholders/${PLACEHOLDERS[p.category]}.svg`;
+}
+
+export const SECTION_ORDER: Category[] = ['Skincare', 'Makeup', "Men's Grooming", 'Hair & Body', 'Healthy Eating & Supplements', 'Fitness & Movement', 'Pets', 'Gifts & Self-care'];
+
+export function slugify(c: string): string {
+  return c.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
 }
