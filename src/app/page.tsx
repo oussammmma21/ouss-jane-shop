@@ -3,8 +3,8 @@ import { ALIEXPRESS_GROUP, PRODUCTS, SECTION_ORDER, slugify } from '@/data/produ
 import HomeCatalog from '@/components/HomeCatalog';
 
 export default function Home() {
-  const sections = SECTION_ORDER.map((c) => {
-    const items = PRODUCTS.filter((p) => p.category === c);
+  const sections: { name: string; id: string; items: typeof PRODUCTS }[] = SECTION_ORDER.map((c) => {
+    const items = PRODUCTS.filter((p) => p.category === c && p.affiliateLink);
     // AliExpress and ClickBank items lead, interleaved; the rest follow in their existing order
     const ae = items.filter((p) => p.group === ALIEXPRESS_GROUP);
     const cb = items.filter((p) => p.id.startsWith('cb-'));
@@ -13,6 +13,8 @@ export default function Home() {
     const sorted = [...lead, ...items.filter((p) => !lead.includes(p))];
     return { name: c, id: slugify(c), items: sorted };
   }).filter((s) => s.items.length > 0);
+  const soon = PRODUCTS.filter((p) => !p.affiliateLink);
+  if (soon.length) sections.push({ name: 'Coming soon', id: 'coming-soon', items: soon });
 
   return (
     <div>

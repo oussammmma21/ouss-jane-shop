@@ -1,4 +1,4 @@
-export type Category = "Skincare" | "Makeup" | "Men's Grooming" | "Hair & Body" | "Fitness & Movement" | "Healthy Eating & Supplements" | "Pets" | "Gifts & Self-care";
+export type Category = "Skincare" | "Makeup" | "Men's Grooming" | "Hair & Body" | "Fitness & Movement" | "Healthy Eating & Supplements" | "Pets" | "Gifts & Self-care" | "Clothing";
 
 export interface Product {
   id: string;
@@ -20,7 +20,7 @@ export interface Product {
 
 export const ALIEXPRESS_GROUP = 'AliExpress picks';
 
-export const CATEGORIES: ('All' | Category)[] = ['All', "Skincare", "Makeup", "Men's Grooming", "Hair & Body", "Fitness & Movement", "Healthy Eating & Supplements", "Pets", "Gifts & Self-care"];
+export const CATEGORIES: ('All' | Category)[] = ['All', "Skincare", "Makeup", "Men's Grooming", "Hair & Body", "Fitness & Movement", "Healthy Eating & Supplements", "Pets", "Gifts & Self-care", "Clothing"];
 
 // Real, existing products. Links stay empty until affiliate links are provided.
 export const PRODUCTS: Product[] = [
@@ -594,6 +594,298 @@ export const PRODUCTS: Product[] = [
   "editorsPick": false,
   "group": "AliExpress picks",
   "image": "/products/collagen-overnight-mask.jpg"
+ },
+ {
+  "id": "lash-kit-720",
+  "brand": "AliExpress",
+  "title": "Eyelash Extension Kit, 720/200 pcs",
+  "description": "DIY eyelash extension kit with lash bond, sealant and tweezers.",
+  "category": "Makeup",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3c2Ftyh",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/lash-kit-720.jpg"
+ },
+ {
+  "id": "wispy-lash-clusters",
+  "brand": "AliExpress",
+  "title": "Wispy Lash Clusters with Spikes",
+  "description": "DIY D-curve lash clusters.",
+  "category": "Makeup",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c4nh1s4d",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/wispy-lash-clusters.jpg"
+ },
+ {
+  "id": "lash-clusters-15-row",
+  "brand": "AliExpress",
+  "title": "15-Row Lash Clusters",
+  "description": "Spiky individual lash clusters.",
+  "category": "Makeup",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c4lPOk1r",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/lash-clusters-15-row.jpg"
+ },
+ {
+  "id": "gege-bear-mascara",
+  "brand": "AliExpress",
+  "title": "Gege Bear Waterproof Curling Mascara",
+  "description": "Waterproof curling mascara.",
+  "category": "Makeup",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3hetKPb",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/gege-bear-mascara.jpg"
+ },
+ {
+  "id": "catkin-mascara",
+  "brand": "AliExpress",
+  "title": "CATKIN Volumizing Mascara",
+  "description": "Waterproof volumizing and lengthening mascara.",
+  "category": "Makeup",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3NyF8zX",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/catkin-mascara.jpg"
+ },
+ {
+  "id": "cappuvini-mascara",
+  "brand": "AliExpress",
+  "title": "Cappuvini Waterproof Mascara",
+  "description": "Waterproof curling mascara.",
+  "category": "Makeup",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3ofz37X",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/cappuvini-mascara.jpg"
+ },
+ {
+  "id": "qibest-silk-mascara",
+  "brand": "AliExpress",
+  "title": "QIBEST Silk Fiber Mascara, 2-Pack",
+  "description": "Silk fiber mascara, 2 pack.",
+  "category": "Makeup",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3MBcPFf",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/qibest-silk-mascara.jpg"
+ },
+ {
+  "id": "spicy-plumping-lip-gloss",
+  "brand": "AliExpress",
+  "title": "Spicy Tingle Plumping Lip Gloss",
+  "description": "Plumping lip gloss.",
+  "category": "Makeup",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c37gOG37",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/spicy-plumping-lip-gloss.jpg"
+ },
+ {
+  "id": "lip-plumping-oil-essential",
+  "brand": "AliExpress",
+  "title": "Instant Lip Plumping Essential Oil",
+  "description": "Lip plumping oil.",
+  "category": "Makeup",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3uNK4pJ",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/lip-plumping-oil-essential.jpg"
+ },
+ {
+  "id": "clear-plumping-lip-oil",
+  "brand": "AliExpress",
+  "title": "Clear Plumping Lip Oil Gloss",
+  "description": "Clear lip oil gloss.",
+  "category": "Makeup",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3ZgY58Z",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/clear-plumping-lip-oil.jpg"
+ },
+ {
+  "id": "mens-hoodie-cargo-set",
+  "brand": "AliExpress",
+  "title": "Men's Hoodie and Cargo Pants Set",
+  "description": "Men's half-zip hoodie and cargo pants, two-piece set.",
+  "category": "Clothing",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c4Kop6Gl",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/mens-hoodie-cargo-set.jpg"
+ },
+ {
+  "id": "mens-fleece-camo-tracksuit",
+  "brand": "AliExpress",
+  "title": "Men's Fleece-Lined Camo Tracksuit",
+  "description": "Men's hooded jacket and cargo pants, fleece-lined, two-piece set.",
+  "category": "Clothing",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3PRftW5",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/mens-fleece-camo-tracksuit.jpg"
+ },
+ {
+  "id": "mens-zip-hoodie-jogger-set",
+  "brand": "AliExpress",
+  "title": "Men's Full-Zip Hoodie and Jogger Set",
+  "description": "Men's full-zip hoodie and cargo joggers, two-piece set.",
+  "category": "Clothing",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3dhPyJF",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/mens-zip-hoodie-jogger-set.jpg"
+ },
+ {
+  "id": "mens-nylon-half-zip-set",
+  "brand": "AliExpress",
+  "title": "Men's Nylon Half-Zip and Cargo Pants Set",
+  "description": "Men's nylon half-zip pullover and drawstring pants, two-piece set.",
+  "category": "Clothing",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c4D6qkdn",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/mens-nylon-half-zip-set.jpg"
+ },
+ {
+  "id": "womens-cardigan-wide-leg-set",
+  "brand": "AliExpress",
+  "title": "Women's Knit Cardigan and Wide-Leg Pants Set",
+  "description": "Women's knit cardigan and wide-leg pants, two-piece set.",
+  "category": "Clothing",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c31Y1e1r",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/womens-cardigan-wide-leg-set.jpg"
+ },
+ {
+  "id": "womens-sweater-coat-suit",
+  "brand": "AliExpress",
+  "title": "Women's Sweater Coat and Wide-Leg Pants Suit",
+  "description": "Women's knit sweater coat and wide-leg pants, two-piece set.",
+  "category": "Clothing",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c4bSJhnr",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/womens-sweater-coat-suit.jpg"
+ },
+ {
+  "id": "seamless-yoga-leggings",
+  "brand": "AliExpress",
+  "title": "Seamless High-Waist Yoga Leggings",
+  "description": "Seamless high-waist leggings for women.",
+  "category": "Clothing",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3NK7EJT",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/seamless-yoga-leggings.jpg"
+ },
+ {
+  "id": "sculpt-scrunch-leggings",
+  "brand": "AliExpress",
+  "title": "Sculpt Scrunch Seamless Leggings",
+  "description": "Seamless scrunch leggings for women.",
+  "category": "Clothing",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3t8Z38v",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/sculpt-scrunch-leggings.jpg"
+ },
+ {
+  "id": "ribbed-scrunch-leggings",
+  "brand": "AliExpress",
+  "title": "Ribbed-Band Scrunch Yoga Leggings",
+  "description": "Ribbed-band scrunch leggings for women.",
+  "category": "Clothing",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c4rq1ru1",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/ribbed-scrunch-leggings.jpg"
+ },
+ {
+  "id": "histello-flare-leggings",
+  "brand": "AliExpress",
+  "title": "HISTELLO Flare Seamless Leggings",
+  "description": "Seamless flare leggings for women.",
+  "category": "Clothing",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3GWoLMh",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/histello-flare-leggings.jpg"
+ },
+ {
+  "id": "cerave-moisturizing-cream",
+  "brand": "CeraVe",
+  "title": "Moisturizing Cream",
+  "description": "Body and face moisturizing cream.",
+  "category": "Skincare",
+  "affiliateLink": "",
+  "editorsPick": true
+ },
+ {
+  "id": "braun-series-7-electric-shaver",
+  "brand": "Braun",
+  "title": "Series 7 Electric Shaver",
+  "description": "Electric foil shaver.",
+  "category": "Men's Grooming",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "olaplex-no-3-hair-perfector",
+  "brand": "Olaplex",
+  "title": "No. 3 Hair Perfector",
+  "description": "At-home hair treatment.",
+  "category": "Hair & Body",
+  "affiliateLink": "",
+  "editorsPick": true
+ },
+ {
+  "id": "manduka-pro-yoga-mat",
+  "brand": "Manduka",
+  "title": "PRO Yoga Mat",
+  "description": "Yoga mat.",
+  "category": "Fitness & Movement",
+  "affiliateLink": "",
+  "editorsPick": true
+ },
+ {
+  "id": "fit-simplify-resistance-loop-exercise-bands",
+  "brand": "Fit Simplify",
+  "title": "Resistance Loop Exercise Bands",
+  "description": "Set of five loop bands.",
+  "category": "Fitness & Movement",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "kong-classic-dog-toy",
+  "brand": "KONG",
+  "title": "Classic Dog Toy",
+  "description": "Stuffable rubber chew toy.",
+  "category": "Pets",
+  "affiliateLink": "",
+  "editorsPick": true
+ },
+ {
+  "id": "furminator-deshedding-tool",
+  "brand": "FURminator",
+  "title": "deShedding Tool",
+  "description": "Brush for shedding.",
+  "category": "Pets",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "fujifilm-instax-mini-instant-camera",
+  "brand": "Fujifilm",
+  "title": "Instax Mini Instant Camera",
+  "description": "Instant film camera.",
+  "category": "Gifts & Self-care",
+  "affiliateLink": "",
+  "editorsPick": false
  }
 ];
 
@@ -606,6 +898,7 @@ const PLACEHOLDERS: Record<Category, string> = {
   'Healthy Eating & Supplements': 'healthy-eating',
   'Pets': 'pets',
   'Gifts & Self-care': 'gifts',
+  'Clothing': 'clothing',
 };
 
 /** Real photo if set, otherwise a clean generic category placeholder. */
@@ -613,7 +906,7 @@ export function productImage(p: Product): string {
   return p.image ?? `/placeholders/${PLACEHOLDERS[p.category]}.svg`;
 }
 
-export const SECTION_ORDER: Category[] = ['Skincare', 'Makeup', "Men's Grooming", 'Hair & Body', 'Healthy Eating & Supplements', 'Fitness & Movement', 'Pets', 'Gifts & Self-care'];
+export const SECTION_ORDER: Category[] = ['Skincare', 'Makeup', 'Clothing', "Men's Grooming", 'Hair & Body', 'Healthy Eating & Supplements', 'Fitness & Movement', 'Pets', 'Gifts & Self-care'];
 
 export function slugify(c: string): string {
   return c.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

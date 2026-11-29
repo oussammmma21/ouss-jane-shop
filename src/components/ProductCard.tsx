@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Sparkles, Palette, Scissors, Shield, Dumbbell, Apple, PawPrint, Gift, ArrowRight } from 'lucide-react';
+import { Sparkles, Palette, Scissors, Shield, Dumbbell, Apple, PawPrint, Gift, Shirt, ArrowRight } from 'lucide-react';
 import { Product, Category, productImage } from '@/data/products';
 
 const ICONS: Record<Category, typeof Sparkles> = {
@@ -11,6 +11,7 @@ const ICONS: Record<Category, typeof Sparkles> = {
   'Healthy Eating & Supplements': Apple,
   'Pets': PawPrint,
   'Gifts & Self-care': Gift,
+  'Clothing': Shirt,
 };
 const TINTS: Record<Category, string> = {
   'Skincare': 'bg-gradient-to-br from-[#22d3ee] to-[#2563eb] text-white',
@@ -21,6 +22,7 @@ const TINTS: Record<Category, string> = {
   'Healthy Eating & Supplements': 'bg-gradient-to-br from-[#84cc16] to-[#15803d] text-white',
   'Pets': 'bg-gradient-to-br from-[#38bdf8] to-[#5b21b6] text-white',
   'Gifts & Self-care': 'bg-gradient-to-br from-[#a855f7] to-[#5b21b6] text-white',
+  'Clothing': 'bg-gradient-to-br from-[#14b8a6] to-[#4338ca] text-white',
 };
 
 export function ProductIcon({ category, size = 'h-28' }: { category: Category; size?: string }) {
