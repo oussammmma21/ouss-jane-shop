@@ -20,7 +20,6 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
         <ArrowLeft className="w-4 h-4" /> Back to shop
       </Link>
       <div className="mt-8 grid gap-10 md:grid-cols-2 items-start">
-        // eslint-disable-next-line @next/next/no-img-element
         <img src={productImage(product)} alt={product.title} className="w-full max-h-[28rem] rounded-2xl object-cover bg-sand" />
         <div>
           <p className="text-xs font-medium text-sage uppercase tracking-wide">{product.category}</p>

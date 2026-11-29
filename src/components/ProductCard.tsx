@@ -39,7 +39,6 @@ export default function ProductCard({ product }: { product: Product }) {
       {product.editorsPick && (
         <span className="absolute top-6 left-6 z-10 rounded-full bg-blush text-ink text-xs font-bold px-3 py-1 shadow">Editor&apos;s pick</span>
       )}
-      // eslint-disable-next-line @next/next/no-img-element
       <img src={productImage(product)} alt={product.title} loading="lazy" className="h-56 w-full rounded-2xl object-cover bg-sand" />
       <div className="pt-4 flex-1 flex flex-col">
         <p className="text-xs font-semibold text-sage uppercase tracking-wide">{product.category}</p>
