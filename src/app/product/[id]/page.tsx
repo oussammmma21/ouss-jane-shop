@@ -20,7 +20,12 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
         <ArrowLeft className="w-4 h-4" /> Back to shop
       </Link>
       <div className="mt-8 grid gap-10 md:grid-cols-2 items-start">
-        <ProductIcon category={product.category} size="h-72" />
+        {product.image ? (
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={product.image} alt={product.title} className="w-full max-h-[28rem] rounded-2xl object-cover bg-sand" />
+        ) : (
+          <ProductIcon category={product.category} size="h-72" />
+        )}
         <div>
           <p className="text-xs font-medium text-sage uppercase tracking-wide">{product.category}</p>
           <p className="mt-2 text-ink/60 font-medium">{product.brand}</p>
@@ -34,8 +39,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
             ) : (
               <span className="inline-block rounded-full bg-sand text-ink/60 font-medium px-8 py-3.5">Link coming soon</span>
             )}
-            {product.group === 'AliExpress picks' && <p className="mt-3 text-xs text-ink/70">AliExpress items ship from China, so delivery can take longer.</p>}
-            <p className="mt-3 text-xs text-ink/60">This may be an affiliate link: we may earn a commission at no extra cost to you. Not medical advice, talk to your doctor before starting any supplement or exercise plan.</p>
+            {product.category === 'Healthy Eating & Supplements' && <p className="mt-3 text-xs text-ink/60">Not medical advice, talk to your doctor before starting any supplement.</p>}
           </div>
         </div>
       </div>

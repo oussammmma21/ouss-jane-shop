@@ -39,7 +39,12 @@ export default function ProductCard({ product }: { product: Product }) {
       {product.editorsPick && (
         <span className="absolute top-6 left-6 z-10 rounded-full bg-blush text-ink text-xs font-bold px-3 py-1 shadow">Editor&apos;s pick</span>
       )}
-      <ProductIcon category={product.category} />
+      {product.image ? (
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={product.image} alt={product.title} loading="lazy" className="h-56 w-full rounded-2xl object-cover bg-sand" />
+      ) : (
+        <ProductIcon category={product.category} />
+      )}
       <div className="pt-4 flex-1 flex flex-col">
         <p className="text-xs font-semibold text-sage uppercase tracking-wide">{product.category}</p>
         <p className="mt-1 text-sm font-medium text-ink/60">{product.brand}</p>
@@ -47,7 +52,6 @@ export default function ProductCard({ product }: { product: Product }) {
           <Link href={`/product/${product.id}`} className="hover:text-sage">{product.title}</Link>
         </h3>
         <p className="mt-2 text-sm text-ink/70 flex-1">{product.description}</p>
-        {product.group === 'AliExpress picks' && <p className="mt-2 text-xs text-ink/60">AliExpress item. Ships from China. Affiliate link.</p>}
         <div className="mt-4 flex items-center justify-between gap-2">
           <Link href={`/product/${product.id}`} className="text-sm font-semibold text-violet inline-flex items-center gap-1 hover:underline">
             Details <ArrowRight className="w-4 h-4" />

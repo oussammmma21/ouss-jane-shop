@@ -28,7 +28,7 @@ export default async function ShopPage({ searchParams }: { searchParams: Promise
         ))}
       </div>
       {active === ALIEXPRESS_GROUP && (
-        <p className="mt-6 rounded-2xl bg-sand/60 border border-sand px-4 py-3 text-sm text-ink/80 max-w-2xl">AliExpress items ship from China, so delivery can take longer. These are affiliate links: we may earn a commission at no extra cost to you.</p>
+        <p className="mt-6 rounded-2xl bg-sand/60 border border-sand px-4 py-3 text-sm text-ink/80 max-w-2xl">AliExpress items ship from China, so delivery can take longer.</p>
       )}
       <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {items.map((p) => <ProductCard key={p.id} product={p} />)}

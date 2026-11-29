@@ -12,6 +12,8 @@ export interface Product {
   editorsPick?: boolean;
   /** Optional group, e.g. "AliExpress picks". */
   group?: string;
+  /** Optional product photo path under /public. */
+  image?: string;
 }
 
 export const ALIEXPRESS_GROUP = 'AliExpress picks';
@@ -721,7 +723,8 @@ export const PRODUCTS: Product[] = [
   "category": "Makeup",
   "affiliateLink": "https://s.click.aliexpress.com/e/_c2zaWE1R",
   "editorsPick": false,
-  "group": "AliExpress picks"
+  "group": "AliExpress picks",
+  "image": "/products/black-beauty-sponge-egg.jpg"
  },
  {
   "id": "makeup-puff-sponge-set",
@@ -731,7 +734,8 @@ export const PRODUCTS: Product[] = [
   "category": "Makeup",
   "affiliateLink": "https://s.click.aliexpress.com/e/_c4LWRAZB",
   "editorsPick": false,
-  "group": "AliExpress picks"
+  "group": "AliExpress picks",
+  "image": "/products/makeup-puff-sponge-set.jpg"
  },
  {
   "id": "waterproof-brown-mascara",
@@ -741,7 +745,8 @@ export const PRODUCTS: Product[] = [
   "category": "Makeup",
   "affiliateLink": "https://s.click.aliexpress.com/e/_c3kcbKZJ",
   "editorsPick": false,
-  "group": "AliExpress picks"
+  "group": "AliExpress picks",
+  "image": "/products/waterproof-brown-mascara.jpg"
  },
  {
   "id": "facial-ice-roller-gua-sha-set",
@@ -751,7 +756,8 @@ export const PRODUCTS: Product[] = [
   "category": "Skincare",
   "affiliateLink": "https://s.click.aliexpress.com/e/_c3PowYm1",
   "editorsPick": false,
-  "group": "AliExpress picks"
+  "group": "AliExpress picks",
+  "image": "/products/facial-ice-roller-gua-sha-set.jpg"
  },
  {
   "id": "electric-scalp-massage-comb",
@@ -761,7 +767,8 @@ export const PRODUCTS: Product[] = [
   "category": "Hair & Body",
   "affiliateLink": "https://s.click.aliexpress.com/e/_c3eZV28N",
   "editorsPick": false,
-  "group": "AliExpress picks"
+  "group": "AliExpress picks",
+  "image": "/products/electric-scalp-massage-comb.jpg"
  },
  {
   "id": "kemei-km-032-trimmer",
@@ -771,7 +778,8 @@ export const PRODUCTS: Product[] = [
   "category": "Men's Grooming",
   "affiliateLink": "https://s.click.aliexpress.com/e/_c4cSdoqD",
   "editorsPick": false,
-  "group": "AliExpress picks"
+  "group": "AliExpress picks",
+  "image": "/products/kemei-km-032-trimmer.jpg"
  },
  {
   "id": "salmon-dna-serum",
@@ -781,7 +789,8 @@ export const PRODUCTS: Product[] = [
   "category": "Skincare",
   "affiliateLink": "https://s.click.aliexpress.com/e/_c4P3IR3P",
   "editorsPick": false,
-  "group": "AliExpress picks"
+  "group": "AliExpress picks",
+  "image": "/products/salmon-dna-serum.jpg"
  },
  {
   "id": "ovw-makeup-brush-set",
@@ -791,7 +800,8 @@ export const PRODUCTS: Product[] = [
   "category": "Makeup",
   "affiliateLink": "https://s.click.aliexpress.com/e/_c3STXyIt",
   "editorsPick": false,
-  "group": "AliExpress picks"
+  "group": "AliExpress picks",
+  "image": "/products/ovw-makeup-brush-set.jpg"
  },
  {
   "id": "collagen-overnight-mask",
@@ -801,6 +811,7 @@ export const PRODUCTS: Product[] = [
   "category": "Skincare",
   "affiliateLink": "https://s.click.aliexpress.com/e/_c3xhSzKH",
   "editorsPick": false,
-  "group": "AliExpress picks"
+  "group": "AliExpress picks",
+  "image": "/products/collagen-overnight-mask.jpg"
  }
 ];
