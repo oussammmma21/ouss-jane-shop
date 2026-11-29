@@ -1,4 +1,4 @@
-import { PRODUCTS } from '@/data/products';
+import { PRODUCTS, productImage } from '@/data/products';
 import { notFound } from 'next/navigation';
 import { ArrowLeft } from 'lucide-react';
 import Link from 'next/link';
@@ -20,12 +20,8 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
         <ArrowLeft className="w-4 h-4" /> Back to shop
       </Link>
       <div className="mt-8 grid gap-10 md:grid-cols-2 items-start">
-        {product.image ? (
-          // eslint-disable-next-line @next/next/no-img-element
-          <img src={product.image} alt={product.title} className="w-full max-h-[28rem] rounded-2xl object-cover bg-sand" />
-        ) : (
-          <ProductIcon category={product.category} size="h-72" />
-        )}
+        // eslint-disable-next-line @next/next/no-img-element
+        <img src={productImage(product)} alt={product.title} className="w-full max-h-[28rem] rounded-2xl object-cover bg-sand" />
         <div>
           <p className="text-xs font-medium text-sage uppercase tracking-wide">{product.category}</p>
           <p className="mt-2 text-ink/60 font-medium">{product.brand}</p>

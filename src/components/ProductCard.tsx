@@ -1,6 +1,6 @@
 import Link from 'next/link';
 import { Sparkles, Palette, Scissors, Shield, Dumbbell, Apple, PawPrint, Gift, ArrowRight } from 'lucide-react';
-import { Product, Category } from '@/data/products';
+import { Product, Category, productImage } from '@/data/products';
 
 const ICONS: Record<Category, typeof Sparkles> = {
   'Skincare': Sparkles,
@@ -39,12 +39,8 @@ export default function ProductCard({ product }: { product: Product }) {
       {product.editorsPick && (
         <span className="absolute top-6 left-6 z-10 rounded-full bg-blush text-ink text-xs font-bold px-3 py-1 shadow">Editor&apos;s pick</span>
       )}
-      {product.image ? (
-        // eslint-disable-next-line @next/next/no-img-element
-        <img src={product.image} alt={product.title} loading="lazy" className="h-56 w-full rounded-2xl object-cover bg-sand" />
-      ) : (
-        <ProductIcon category={product.category} />
-      )}
+      // eslint-disable-next-line @next/next/no-img-element
+      <img src={productImage(product)} alt={product.title} loading="lazy" className="h-56 w-full rounded-2xl object-cover bg-sand" />
       <div className="pt-4 flex-1 flex flex-col">
         <p className="text-xs font-semibold text-sage uppercase tracking-wide">{product.category}</p>
         <p className="mt-1 text-sm font-medium text-ink/60">{product.brand}</p>

@@ -815,3 +815,19 @@ export const PRODUCTS: Product[] = [
   "image": "/products/collagen-overnight-mask.jpg"
  }
 ];
+
+const PLACEHOLDERS: Record<Category, string> = {
+  'Skincare': 'skincare',
+  'Makeup': 'makeup',
+  "Men's Grooming": 'mens-grooming',
+  'Hair & Body': 'hair-body',
+  'Fitness & Movement': 'fitness',
+  'Healthy Eating & Supplements': 'healthy-eating',
+  'Pets': 'pets',
+  'Gifts & Self-care': 'gifts',
+};
+
+/** Real photo if set, otherwise a clean generic category placeholder. */
+export function productImage(p: Product): string {
+  return p.image ?? `/placeholders/${PLACEHOLDERS[p.category]}.svg`;
+}
