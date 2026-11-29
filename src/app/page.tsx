@@ -1,12 +1,16 @@
 import Link from 'next/link';
-import { PRODUCTS, SECTION_ORDER, slugify } from '@/data/products';
-import ProductCard from '@/components/ProductCard';
+import { ALIEXPRESS_GROUP, PRODUCTS, SECTION_ORDER, slugify } from '@/data/products';
+import HomeCatalog from '@/components/HomeCatalog';
 
 export default function Home() {
   const sections = SECTION_ORDER.map((c) => {
     const items = PRODUCTS.filter((p) => p.category === c);
-    // products with a live link first, "coming soon" last
-    const sorted = [...items.filter((p) => p.affiliateLink), ...items.filter((p) => !p.affiliateLink)];
+    // AliExpress and ClickBank items lead, interleaved; the rest follow in their existing order
+    const ae = items.filter((p) => p.group === ALIEXPRESS_GROUP);
+    const cb = items.filter((p) => p.id.startsWith('cb-'));
+    const lead: typeof items = [];
+    for (let i = 0; i < Math.max(ae.length, cb.length); i++) { if (ae[i]) lead.push(ae[i]); if (cb[i]) lead.push(cb[i]); }
+    const sorted = [...lead, ...items.filter((p) => !lead.includes(p))];
     return { name: c, id: slugify(c), items: sorted };
   }).filter((s) => s.items.length > 0);
 
@@ -21,28 +25,8 @@ export default function Home() {
         </div>
       </section>
 
-      <nav aria-label="Sections" className="sticky top-16 z-40 bg-white/95 backdrop-blur border-b border-sand">
-        <div className="max-w-6xl mx-auto px-5 py-3 flex gap-2 overflow-x-auto whitespace-nowrap">
-          {sections.map((s) => (
-            <a key={s.id} href={`#${s.id}`} className="rounded-full border border-sand bg-white hover:border-sage hover:text-sage px-4 py-1.5 text-sm font-medium transition-colors">
-              {s.name}
-            </a>
-          ))}
-        </div>
-      </nav>
-
-      <div className="max-w-6xl mx-auto px-5 pb-16">
-        {sections.map((s) => (
-          <section key={s.id} id={s.id} className="scroll-mt-32 pt-12">
-            <div className="flex items-end justify-between mb-5">
-              <h2 className="text-2xl md:text-3xl font-semibold">{s.name}</h2>
-              <span className="text-sm text-ink/60">{s.items.length}</span>
-            </div>
-            <div className="grid gap-4 grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
-              {s.items.map((p) => <ProductCard key={p.id} product={p} compact />)}
-            </div>
-          </section>
-        ))}
+      <HomeCatalog sections={sections} />
+      <div className="max-w-6xl mx-auto px-5 pb-16 -mt-8">
         <p className="mt-14 text-sm text-ink/60 text-center">
           Some links are affiliate links. <Link href="/disclaimer" className="underline">Affiliate disclosure</Link>
         </p>
