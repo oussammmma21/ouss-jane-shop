@@ -1,10 +1,11 @@
 import Link from 'next/link';
-import { Sparkles, Palette, Scissors, Dumbbell, Apple, PawPrint, Gift, ArrowRight } from 'lucide-react';
+import { Sparkles, Palette, Scissors, Shield, Dumbbell, Apple, PawPrint, Gift, ArrowRight } from 'lucide-react';
 import { Product, Category } from '@/data/products';
 
 const ICONS: Record<Category, typeof Sparkles> = {
   'Skincare': Sparkles,
   'Makeup': Palette,
+  "Men's Grooming": Shield,
   'Hair & Body': Scissors,
   'Fitness & Movement': Dumbbell,
   'Healthy Eating & Supplements': Apple,
@@ -12,8 +13,9 @@ const ICONS: Record<Category, typeof Sparkles> = {
   'Gifts & Self-care': Gift,
 };
 const TINTS: Record<Category, string> = {
-  'Skincare': 'bg-gradient-to-br from-[#ff9ac8] to-[#e11d74] text-white',
-  'Makeup': 'bg-gradient-to-br from-[#ff6b6b] to-[#c2185b] text-white',
+  'Skincare': 'bg-gradient-to-br from-[#22d3ee] to-[#2563eb] text-white',
+  'Makeup': 'bg-gradient-to-br from-[#e879f9] to-[#6d28d9] text-white',
+  "Men's Grooming": 'bg-gradient-to-br from-[#475569] to-[#1e1b4b] text-white',
   'Hair & Body': 'bg-gradient-to-br from-[#ffb347] to-[#ff5e62] text-white',
   'Fitness & Movement': 'bg-gradient-to-br from-[#14b8a6] to-[#0e7490] text-white',
   'Healthy Eating & Supplements': 'bg-gradient-to-br from-[#84cc16] to-[#15803d] text-white',

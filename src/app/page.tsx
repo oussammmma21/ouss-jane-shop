@@ -14,7 +14,7 @@ export default function Home() {
             Look good, feel good, one small habit at a time
           </h1>
           <p className="mt-5 text-lg text-white/85 max-w-2xl mx-auto">
-            Skincare, makeup, hair, fitness, healthy eating, pets and gifts. Real products we like, picked for busy women who want simple routines that fit their week.
+            Skincare, grooming, makeup, fitness, healthy eating, pets and gifts. Real products we like, picked for busy people who want simple routines that fit their week.
           </p>
           <div className="mt-8 flex justify-center gap-3 flex-wrap">
             <Link href="/shop" className="rounded-full bg-blush hover:bg-white text-ink font-bold px-7 py-3.5 inline-flex items-center gap-2 transition-colors">
@@ -29,7 +29,7 @@ export default function Home() {
 
       <section className="max-w-6xl mx-auto px-5 grid gap-5 md:grid-cols-3 -mt-4">
         {[
-          { icon: Leaf, t: 'Simple routines', d: 'Short, realistic ideas you can start this week.' },
+          { icon: Leaf, t: 'Simple routines', d: 'Short, realistic ideas for her, for him, for anyone.' },
           { icon: Heart, t: 'Real products only', d: 'Well-known brands. No invented reviews, ratings or prices.' },
           { icon: ShieldCheck, t: 'Open about links', d: 'We say clearly when a link is an affiliate link.' },
         ].map(({ icon: I, t, d }) => (

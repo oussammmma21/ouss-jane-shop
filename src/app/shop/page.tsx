@@ -5,7 +5,7 @@ import ProductCard from '@/components/ProductCard';
 
 export const metadata: Metadata = {
   title: 'Shop | Ouss Jane Shop',
-  description: 'Real products across beauty, wellness, fitness, pets and gifts.',
+  description: 'Real products across beauty, grooming, wellness, fitness, pets and gifts.',
 };
 
 export default async function ShopPage({ searchParams }: { searchParams: Promise<{ category?: string }> }) {
@@ -15,7 +15,7 @@ export default async function ShopPage({ searchParams }: { searchParams: Promise
   return (
     <div className="max-w-6xl mx-auto px-5 py-14">
       <h1 className="text-4xl font-semibold">Shop <span className="text-base font-normal text-ink/60">({items.length} products)</span></h1>
-      <p className="mt-3 text-ink/70 max-w-2xl">Real products we like across beauty, wellness, fitness, pets and gifts. Some links are affiliate links, see our <Link href="/disclaimer" className="underline">disclosure</Link>.</p>
+      <p className="mt-3 text-ink/70 max-w-2xl">Real products we like across beauty, grooming, wellness, fitness, pets and gifts. Some links are affiliate links, see our <Link href="/disclaimer" className="underline">disclosure</Link>.</p>
       <div className="mt-8 flex flex-wrap gap-2">
         {CATEGORIES.map((c) => (
           <Link

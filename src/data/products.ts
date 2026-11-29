@@ -1,4 +1,4 @@
-export type Category = "Skincare" | "Makeup" | "Hair & Body" | "Fitness & Movement" | "Healthy Eating & Supplements" | "Pets" | "Gifts & Self-care";
+export type Category = "Skincare" | "Makeup" | "Men's Grooming" | "Hair & Body" | "Fitness & Movement" | "Healthy Eating & Supplements" | "Pets" | "Gifts & Self-care";
 
 export interface Product {
   id: string;
@@ -12,7 +12,7 @@ export interface Product {
   editorsPick?: boolean;
 }
 
-export const CATEGORIES: ('All' | Category)[] = ['All', "Skincare", "Makeup", "Hair & Body", "Fitness & Movement", "Healthy Eating & Supplements", "Pets", "Gifts & Self-care"];
+export const CATEGORIES: ('All' | Category)[] = ['All', "Skincare", "Makeup", "Men's Grooming", "Hair & Body", "Fitness & Movement", "Healthy Eating & Supplements", "Pets", "Gifts & Self-care"];
 
 // Real, existing products. Links stay empty until affiliate links are provided.
 export const PRODUCTS: Product[] = [
@@ -179,6 +179,87 @@ export const PRODUCTS: Product[] = [
   "editorsPick": false
  },
  {
+  "id": "philips-norelco-oneblade-360",
+  "brand": "Philips Norelco",
+  "title": "OneBlade 360",
+  "description": "Electric trimmer and shaver.",
+  "category": "Men's Grooming",
+  "affiliateLink": "",
+  "editorsPick": true
+ },
+ {
+  "id": "braun-series-7-electric-shaver",
+  "brand": "Braun",
+  "title": "Series 7 Electric Shaver",
+  "description": "Electric foil shaver.",
+  "category": "Men's Grooming",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "gillette-fusion5-proglide-razor",
+  "brand": "Gillette",
+  "title": "Fusion5 ProGlide Razor",
+  "description": "Five-blade razor.",
+  "category": "Men's Grooming",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "cremo-barber-grade-shave-cream",
+  "brand": "Cremo",
+  "title": "Barber Grade Shave Cream",
+  "description": "Shave cream.",
+  "category": "Men's Grooming",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "dr-squatch-pine-tar-bar-soap",
+  "brand": "Dr. Squatch",
+  "title": "Pine Tar Bar Soap",
+  "description": "Bar soap.",
+  "category": "Men's Grooming",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "old-spice-pure-sport-antiperspirant",
+  "brand": "Old Spice",
+  "title": "Pure Sport Antiperspirant",
+  "description": "Antiperspirant and deodorant stick.",
+  "category": "Men's Grooming",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "baxter-of-california-clay-pomade",
+  "brand": "Baxter of California",
+  "title": "Clay Pomade",
+  "description": "Hair styling pomade.",
+  "category": "Men's Grooming",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "wahl-elite-pro-high-performance-haircut-kit",
+  "brand": "Wahl",
+  "title": "Elite Pro High Performance Haircut Kit",
+  "description": "Home hair clipper kit.",
+  "category": "Men's Grooming",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "kiehl-s-facial-fuel-energizing-moisturizer-for-men",
+  "brand": "Kiehl's",
+  "title": "Facial Fuel Energizing Moisturizer for Men",
+  "description": "Face moisturizer.",
+  "category": "Men's Grooming",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
   "id": "olaplex-no-3-hair-perfector",
   "brand": "Olaplex",
   "title": "No. 3 Hair Perfector",
@@ -341,6 +422,24 @@ export const PRODUCTS: Product[] = [
   "editorsPick": false
  },
  {
+  "id": "trx-home2-suspension-trainer-system",
+  "brand": "TRX",
+  "title": "HOME2 Suspension Trainer System",
+  "description": "Bodyweight suspension trainer.",
+  "category": "Fitness & Movement",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "perfect-pushup-elite-push-up-handles",
+  "brand": "Perfect Pushup",
+  "title": "Elite Push-Up Handles",
+  "description": "Rotating push-up handles.",
+  "category": "Fitness & Movement",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
   "id": "vital-proteins-collagen-peptides",
   "brand": "Vital Proteins",
   "title": "Collagen Peptides",
@@ -381,6 +480,33 @@ export const PRODUCTS: Product[] = [
   "brand": "Nature Made",
   "title": "Vitamin D3",
   "description": "Vitamin D supplement.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "ritual-essential-for-men-multivitamin",
+  "brand": "Ritual",
+  "title": "Essential for Men Multivitamin",
+  "description": "Daily multivitamin.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "garden-of-life-vitamin-code-men",
+  "brand": "Garden of Life",
+  "title": "Vitamin Code Men",
+  "description": "Whole food multivitamin.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "optimum-nutrition-micronized-creatine-powder",
+  "brand": "Optimum Nutrition",
+  "title": "Micronized Creatine Powder",
+  "description": "Creatine supplement powder.",
   "category": "Healthy Eating & Supplements",
   "affiliateLink": "",
   "editorsPick": false
