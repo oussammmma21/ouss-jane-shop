@@ -6,7 +6,7 @@ export default function Footer() {
       <div className="max-w-6xl mx-auto px-5 py-12 grid gap-8 md:grid-cols-3 text-sm">
         <div className="space-y-3">
           <p className="font-serif text-lg font-semibold">Ouss Jane Shop</p>
-          <p className="text-ink/70 max-w-xs">Simple wellness picks for everyday life. Some links on this site are affiliate links.</p>
+          <p className="text-ink/70 max-w-xs">Real beauty, wellness, fitness, pet and gift picks. Some links on this site are affiliate links.</p>
         </div>
         <div className="space-y-2">
           <p className="font-semibold">Explore</p>

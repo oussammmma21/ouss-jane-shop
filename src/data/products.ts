@@ -1,34 +1,586 @@
-export type Category = 'Fitness & Movement' | 'Healthy Eating' | 'Sleep & Stress' | 'Supplements & Daily Care';
+export type Category = "Skincare" | "Makeup" | "Hair & Body" | "Fitness & Movement" | "Healthy Eating & Supplements" | "Pets" | "Gifts & Self-care";
 
 export interface Product {
   id: string;
+  brand: string;
   title: string;
+  /** Plain product type only. No claims, ratings, prices or reviews. */
   description: string;
   category: Category;
-  highlights: string[];
   /** Set to the real affiliate URL when available. Empty means "coming soon". */
   affiliateLink: string;
-  featured?: boolean;
+  editorsPick?: boolean;
 }
 
-export const CATEGORIES: ('All' | Category)[] = [
-  'All',
-  'Fitness & Movement',
-  'Healthy Eating',
-  'Sleep & Stress',
-  'Supplements & Daily Care',
-];
+export const CATEGORIES: ('All' | Category)[] = ['All', "Skincare", "Makeup", "Hair & Body", "Fitness & Movement", "Healthy Eating & Supplements", "Pets", "Gifts & Self-care"];
 
-// Placeholder shortlist. Products, descriptions and links get replaced with
-// real, verified offers (ClickBank / MarketHealth) once affiliate links exist.
+// Real, existing products. Links stay empty until affiliate links are provided.
 export const PRODUCTS: Product[] = [
-  { id: 'yoga-program', title: 'Yoga Program for Women', description: 'A guided, video-based yoga program to build strength and flexibility at home.', category: 'Fitness & Movement', highlights: ['Video workouts', 'Beginner friendly', 'At-home routine'], affiliateLink: '', featured: true },
-  { id: 'home-pilates', title: 'Home Pilates Plan', description: 'Short low-impact sessions that fit a busy week.', category: 'Fitness & Movement', highlights: ['Low impact', '20-minute sessions'], affiliateLink: '' },
-  { id: 'mobility-routine', title: 'Daily Mobility Routine', description: 'Gentle stretching and joint mobility for desk days.', category: 'Fitness & Movement', highlights: ['Gentle', 'No equipment'], affiliateLink: '' },
-  { id: 'meal-plans', title: 'Personalized Meal Plans', description: 'Meal plans and shopping lists built around your food preferences.', category: 'Healthy Eating', highlights: ['Weekly plans', 'Shopping lists'], affiliateLink: '', featured: true },
-  { id: 'smoothie-guide', title: 'Smoothie and Snack Guide', description: 'Simple recipes for quick breakfasts and snacks.', category: 'Healthy Eating', highlights: ['Quick recipes', 'Whole ingredients'], affiliateLink: '' },
-  { id: 'gut-care', title: 'Gut Health Guide', description: 'An easy introduction to eating for digestion and comfort.', category: 'Healthy Eating', highlights: ['Beginner guide', 'Food-first'], affiliateLink: '' },
-  { id: 'sleep-routine', title: 'Better Sleep Routine', description: 'Evening habits and a wind-down plan for more restful nights.', category: 'Sleep & Stress', highlights: ['Evening routine', 'Habit tracker'], affiliateLink: '', featured: true },
-  { id: 'guided-meditation', title: 'Guided Meditation Pack', description: 'Short guided sessions for calm and focus.', category: 'Sleep & Stress', highlights: ['5 to 15 minutes', 'Audio guides'], affiliateLink: '' },
-  { id: 'daily-vitamins', title: 'Daily Wellness Supplements', description: 'Vitamin and mineral support for everyday routines. Not a substitute for medical advice.', category: 'Supplements & Daily Care', highlights: ['Daily use', 'Check with your doctor'], affiliateLink: '' },
+ {
+  "id": "cerave-moisturizing-cream",
+  "brand": "CeraVe",
+  "title": "Moisturizing Cream",
+  "description": "Body and face moisturizing cream.",
+  "category": "Skincare",
+  "affiliateLink": "",
+  "editorsPick": true
+ },
+ {
+  "id": "cerave-hydrating-facial-cleanser",
+  "brand": "CeraVe",
+  "title": "Hydrating Facial Cleanser",
+  "description": "Gentle daily face wash.",
+  "category": "Skincare",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "la-roche-posay-toleriane-double-repair-face-moisturizer",
+  "brand": "La Roche-Posay",
+  "title": "Toleriane Double Repair Face Moisturizer",
+  "description": "Daily face moisturizer.",
+  "category": "Skincare",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "the-ordinary-niacinamide-10-zinc-1",
+  "brand": "The Ordinary",
+  "title": "Niacinamide 10% + Zinc 1%",
+  "description": "Water-based face serum.",
+  "category": "Skincare",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "the-ordinary-hyaluronic-acid-2-b5",
+  "brand": "The Ordinary",
+  "title": "Hyaluronic Acid 2% + B5",
+  "description": "Hydrating face serum.",
+  "category": "Skincare",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "neutrogena-hydro-boost-water-gel",
+  "brand": "Neutrogena",
+  "title": "Hydro Boost Water Gel",
+  "description": "Lightweight gel face moisturizer.",
+  "category": "Skincare",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "eltamd-uv-clear-broad-spectrum-spf-46",
+  "brand": "EltaMD",
+  "title": "UV Clear Broad-Spectrum SPF 46",
+  "description": "Daily facial sunscreen.",
+  "category": "Skincare",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "paula-s-choice-skin-perfecting-2-bha-liquid-exfoliant",
+  "brand": "Paula's Choice",
+  "title": "Skin Perfecting 2% BHA Liquid Exfoliant",
+  "description": "Leave-on exfoliating treatment.",
+  "category": "Skincare",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "cetaphil-gentle-skin-cleanser",
+  "brand": "Cetaphil",
+  "title": "Gentle Skin Cleanser",
+  "description": "Everyday face and body cleanser.",
+  "category": "Skincare",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "maybelline-lash-sensational-mascara",
+  "brand": "Maybelline",
+  "title": "Lash Sensational Mascara",
+  "description": "Everyday volumizing mascara.",
+  "category": "Makeup",
+  "affiliateLink": "",
+  "editorsPick": true
+ },
+ {
+  "id": "fenty-beauty-pro-filt-r-soft-matte-longwear-foundation",
+  "brand": "Fenty Beauty",
+  "title": "Pro Filt'r Soft Matte Longwear Foundation",
+  "description": "Full-coverage liquid foundation.",
+  "category": "Makeup",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "e-l-f-cosmetics-halo-glow-liquid-filter",
+  "brand": "e.l.f. Cosmetics",
+  "title": "Halo Glow Liquid Filter",
+  "description": "Liquid complexion booster.",
+  "category": "Makeup",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "rare-beauty-soft-pinch-liquid-blush",
+  "brand": "Rare Beauty",
+  "title": "Soft Pinch Liquid Blush",
+  "description": "Liquid blush.",
+  "category": "Makeup",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "nyx-professional-makeup-butter-gloss",
+  "brand": "NYX Professional Makeup",
+  "title": "Butter Gloss",
+  "description": "Creamy lip gloss.",
+  "category": "Makeup",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "l-or-al-paris-voluminous-lash-paradise-mascara",
+  "brand": "L'Oréal Paris",
+  "title": "Voluminous Lash Paradise Mascara",
+  "description": "Volumizing mascara.",
+  "category": "Makeup",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "charlotte-tilbury-pillow-talk-lipstick",
+  "brand": "Charlotte Tilbury",
+  "title": "Pillow Talk Lipstick",
+  "description": "Classic nude-pink lipstick.",
+  "category": "Makeup",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "urban-decay-all-nighter-setting-spray",
+  "brand": "Urban Decay",
+  "title": "All Nighter Setting Spray",
+  "description": "Makeup setting spray.",
+  "category": "Makeup",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "maybelline-fit-me-matte-poreless-foundation",
+  "brand": "Maybelline",
+  "title": "Fit Me Matte + Poreless Foundation",
+  "description": "Drugstore liquid foundation.",
+  "category": "Makeup",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "olaplex-no-3-hair-perfector",
+  "brand": "Olaplex",
+  "title": "No. 3 Hair Perfector",
+  "description": "At-home hair treatment.",
+  "category": "Hair & Body",
+  "affiliateLink": "",
+  "editorsPick": true
+ },
+ {
+  "id": "revlon-one-step-volumizer-hair-dryer-and-styler",
+  "brand": "Revlon",
+  "title": "One-Step Volumizer Hair Dryer and Styler",
+  "description": "Hot-air brush and dryer.",
+  "category": "Hair & Body",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "dyson-supersonic-hair-dryer",
+  "brand": "Dyson",
+  "title": "Supersonic Hair Dryer",
+  "description": "Professional-style hair dryer.",
+  "category": "Hair & Body",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "moroccanoil-moroccanoil-treatment",
+  "brand": "Moroccanoil",
+  "title": "Moroccanoil Treatment",
+  "description": "Argan oil hair treatment.",
+  "category": "Hair & Body",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "cantu-shea-butter-leave-in-conditioning-repair-cream",
+  "brand": "Cantu",
+  "title": "Shea Butter Leave-In Conditioning Repair Cream",
+  "description": "Leave-in conditioner.",
+  "category": "Hair & Body",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "native-deodorant",
+  "brand": "Native",
+  "title": "Deodorant",
+  "description": "Everyday deodorant.",
+  "category": "Hair & Body",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "bio-oil-skincare-oil",
+  "brand": "Bio-Oil",
+  "title": "Skincare Oil",
+  "description": "Body and face skincare oil.",
+  "category": "Hair & Body",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "aveeno-daily-moisturizing-lotion",
+  "brand": "Aveeno",
+  "title": "Daily Moisturizing Lotion",
+  "description": "Everyday body lotion.",
+  "category": "Hair & Body",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "dove-deep-moisture-body-wash",
+  "brand": "Dove",
+  "title": "Deep Moisture Body Wash",
+  "description": "Moisturizing body wash.",
+  "category": "Hair & Body",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "manduka-pro-yoga-mat",
+  "brand": "Manduka",
+  "title": "PRO Yoga Mat",
+  "description": "Yoga mat.",
+  "category": "Fitness & Movement",
+  "affiliateLink": "",
+  "editorsPick": true
+ },
+ {
+  "id": "triggerpoint-grid-foam-roller",
+  "brand": "TriggerPoint",
+  "title": "GRID Foam Roller",
+  "description": "Foam roller for stretching and recovery.",
+  "category": "Fitness & Movement",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "hydro-flask-wide-mouth-water-bottle",
+  "brand": "Hydro Flask",
+  "title": "Wide Mouth Water Bottle",
+  "description": "Insulated stainless steel bottle.",
+  "category": "Fitness & Movement",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "stanley-quencher-h2-0-flowstate-tumbler",
+  "brand": "Stanley",
+  "title": "Quencher H2.0 FlowState Tumbler",
+  "description": "Insulated tumbler with straw lid.",
+  "category": "Fitness & Movement",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "therabody-theragun-mini",
+  "brand": "Therabody",
+  "title": "Theragun Mini",
+  "description": "Portable percussive massage device.",
+  "category": "Fitness & Movement",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "bowflex-selecttech-552-adjustable-dumbbells",
+  "brand": "Bowflex",
+  "title": "SelectTech 552 Adjustable Dumbbells",
+  "description": "Adjustable dumbbell pair.",
+  "category": "Fitness & Movement",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "fit-simplify-resistance-loop-exercise-bands",
+  "brand": "Fit Simplify",
+  "title": "Resistance Loop Exercise Bands",
+  "description": "Set of five loop bands.",
+  "category": "Fitness & Movement",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "crossrope-get-lean-set",
+  "brand": "Crossrope",
+  "title": "Get Lean Set",
+  "description": "Weighted jump rope set.",
+  "category": "Fitness & Movement",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "gaiam-essentials-yoga-block",
+  "brand": "Gaiam",
+  "title": "Essentials Yoga Block",
+  "description": "Foam yoga block.",
+  "category": "Fitness & Movement",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "vital-proteins-collagen-peptides",
+  "brand": "Vital Proteins",
+  "title": "Collagen Peptides",
+  "description": "Collagen powder.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "",
+  "editorsPick": true
+ },
+ {
+  "id": "ritual-essential-for-women-multivitamin",
+  "brand": "Ritual",
+  "title": "Essential for Women Multivitamin",
+  "description": "Daily multivitamin.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "ag1-ag1-daily-greens-powder",
+  "brand": "AG1",
+  "title": "AG1 Daily Greens Powder",
+  "description": "Powdered greens and supplement blend.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "garden-of-life-vitamin-code-women",
+  "brand": "Garden of Life",
+  "title": "Vitamin Code Women",
+  "description": "Whole food multivitamin.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "nature-made-vitamin-d3",
+  "brand": "Nature Made",
+  "title": "Vitamin D3",
+  "description": "Vitamin D supplement.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "optimum-nutrition-gold-standard-100-whey",
+  "brand": "Optimum Nutrition",
+  "title": "Gold Standard 100% Whey",
+  "description": "Whey protein powder.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "orgain-organic-protein-powder",
+  "brand": "Orgain",
+  "title": "Organic Protein Powder",
+  "description": "Plant-based protein powder.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "nutribullet-personal-blender",
+  "brand": "NutriBullet",
+  "title": "Personal Blender",
+  "description": "Compact blender for smoothies.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "instant-pot-duo-multi-use-pressure-cooker",
+  "brand": "Instant Pot",
+  "title": "Duo Multi-Use Pressure Cooker",
+  "description": "Electric pressure cooker.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "kong-classic-dog-toy",
+  "brand": "KONG",
+  "title": "Classic Dog Toy",
+  "description": "Stuffable rubber chew toy.",
+  "category": "Pets",
+  "affiliateLink": "",
+  "editorsPick": true
+ },
+ {
+  "id": "greenies-dental-treats-for-dogs",
+  "brand": "Greenies",
+  "title": "Dental Treats for Dogs",
+  "description": "Dental chew treats.",
+  "category": "Pets",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "furminator-deshedding-tool",
+  "brand": "FURminator",
+  "title": "deShedding Tool",
+  "description": "Brush for shedding.",
+  "category": "Pets",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "chuckit-ultra-ball",
+  "brand": "Chuckit!",
+  "title": "Ultra Ball",
+  "description": "Rubber fetch ball.",
+  "category": "Pets",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "feliway-classic-diffuser-kit",
+  "brand": "Feliway",
+  "title": "Classic Diffuser Kit",
+  "description": "Plug-in diffuser for cats.",
+  "category": "Pets",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "blue-buffalo-life-protection-formula-dog-food",
+  "brand": "Blue Buffalo",
+  "title": "Life Protection Formula Dog Food",
+  "description": "Dry dog food.",
+  "category": "Pets",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "purina-pro-plan-adult-dog-food",
+  "brand": "Purina Pro Plan",
+  "title": "Adult Dog Food",
+  "description": "Dry dog food.",
+  "category": "Pets",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "hill-s-science-diet-adult-dry-dog-food",
+  "brand": "Hill's Science Diet",
+  "title": "Adult Dry Dog Food",
+  "description": "Dry dog food.",
+  "category": "Pets",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "litter-robot-litter-robot-4",
+  "brand": "Litter-Robot",
+  "title": "Litter-Robot 4",
+  "description": "Automatic litter box.",
+  "category": "Pets",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "slip-pure-silk-pillowcase",
+  "brand": "Slip",
+  "title": "Pure Silk Pillowcase",
+  "description": "Silk pillowcase.",
+  "category": "Gifts & Self-care",
+  "affiliateLink": "",
+  "editorsPick": true
+ },
+ {
+  "id": "fujifilm-instax-mini-instant-camera",
+  "brand": "Fujifilm",
+  "title": "Instax Mini Instant Camera",
+  "description": "Instant film camera.",
+  "category": "Gifts & Self-care",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "amazon-kindle-paperwhite",
+  "brand": "Amazon",
+  "title": "Kindle Paperwhite",
+  "description": "E-reader.",
+  "category": "Gifts & Self-care",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "ember-temperature-control-smart-mug",
+  "brand": "Ember",
+  "title": "Temperature Control Smart Mug",
+  "description": "Heated coffee mug.",
+  "category": "Gifts & Self-care",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "diptyque-baies-scented-candle",
+  "brand": "Diptyque",
+  "title": "Baies Scented Candle",
+  "description": "Scented candle.",
+  "category": "Gifts & Self-care",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "yankee-candle-large-jar-candle",
+  "brand": "Yankee Candle",
+  "title": "Large Jar Candle",
+  "description": "Scented candle.",
+  "category": "Gifts & Self-care",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "brooklinen-luxe-core-sheet-set",
+  "brand": "Brooklinen",
+  "title": "Luxe Core Sheet Set",
+  "description": "Bed sheet set.",
+  "category": "Gifts & Self-care",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "philips-sonicare-electric-toothbrush",
+  "brand": "Philips",
+  "title": "Sonicare Electric Toothbrush",
+  "description": "Electric toothbrush.",
+  "category": "Gifts & Self-care",
+  "affiliateLink": "",
+  "editorsPick": false
+ },
+ {
+  "id": "lush-bath-bombs",
+  "brand": "Lush",
+  "title": "Bath Bombs",
+  "description": "Bath bombs.",
+  "category": "Gifts & Self-care",
+  "affiliateLink": "",
+  "editorsPick": false
+ }
 ];
