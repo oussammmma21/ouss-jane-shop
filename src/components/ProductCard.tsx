@@ -47,6 +47,7 @@ export default function ProductCard({ product }: { product: Product }) {
           <Link href={`/product/${product.id}`} className="hover:text-sage">{product.title}</Link>
         </h3>
         <p className="mt-2 text-sm text-ink/70 flex-1">{product.description}</p>
+        {product.group === 'AliExpress picks' && <p className="mt-2 text-xs text-ink/60">AliExpress item. Ships from China. Affiliate link.</p>}
         <div className="mt-4 flex items-center justify-between gap-2">
           <Link href={`/product/${product.id}`} className="text-sm font-semibold text-violet inline-flex items-center gap-1 hover:underline">
             Details <ArrowRight className="w-4 h-4" />

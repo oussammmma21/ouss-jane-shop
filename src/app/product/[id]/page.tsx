@@ -34,6 +34,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
             ) : (
               <span className="inline-block rounded-full bg-sand text-ink/60 font-medium px-8 py-3.5">Link coming soon</span>
             )}
+            {product.group === 'AliExpress picks' && <p className="mt-3 text-xs text-ink/70">AliExpress items ship from China, so delivery can take longer.</p>}
             <p className="mt-3 text-xs text-ink/60">This may be an affiliate link: we may earn a commission at no extra cost to you. Not medical advice, talk to your doctor before starting any supplement or exercise plan.</p>
           </div>
         </div>

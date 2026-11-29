@@ -10,7 +10,11 @@ export interface Product {
   /** Set to the real affiliate URL when available. Empty means "coming soon". */
   affiliateLink: string;
   editorsPick?: boolean;
+  /** Optional group, e.g. "AliExpress picks". */
+  group?: string;
 }
+
+export const ALIEXPRESS_GROUP = 'AliExpress picks';
 
 export const CATEGORIES: ('All' | Category)[] = ['All', "Skincare", "Makeup", "Men's Grooming", "Hair & Body", "Fitness & Movement", "Healthy Eating & Supplements", "Pets", "Gifts & Self-care"];
 
@@ -708,5 +712,95 @@ export const PRODUCTS: Product[] = [
   "category": "Gifts & Self-care",
   "affiliateLink": "",
   "editorsPick": false
+ },
+ {
+  "id": "black-beauty-sponge-egg",
+  "brand": "AliExpress",
+  "title": "Black Beauty Sponge Egg, 2 pcs",
+  "description": "Makeup blending sponges, set of 2.",
+  "category": "Makeup",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c2zaWE1R",
+  "editorsPick": false,
+  "group": "AliExpress picks"
+ },
+ {
+  "id": "makeup-puff-sponge-set",
+  "brand": "AliExpress",
+  "title": "Makeup Puff Sponge Set, 10 pcs",
+  "description": "Makeup puff sponges, set of 10.",
+  "category": "Makeup",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c4LWRAZB",
+  "editorsPick": false,
+  "group": "AliExpress picks"
+ },
+ {
+  "id": "waterproof-brown-mascara",
+  "brand": "AliExpress",
+  "title": "Waterproof Brown Mascara",
+  "description": "Waterproof mascara in brown.",
+  "category": "Makeup",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3kcbKZJ",
+  "editorsPick": false,
+  "group": "AliExpress picks"
+ },
+ {
+  "id": "facial-ice-roller-gua-sha-set",
+  "brand": "AliExpress",
+  "title": "Facial Ice Roller and Gua Sha Set",
+  "description": "Facial ice roller and gua sha tool set.",
+  "category": "Skincare",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3PowYm1",
+  "editorsPick": false,
+  "group": "AliExpress picks"
+ },
+ {
+  "id": "electric-scalp-massage-comb",
+  "brand": "AliExpress",
+  "title": "Electric Scalp Massage Comb with Oil Applicator",
+  "description": "Electric scalp massage comb with an oil applicator.",
+  "category": "Hair & Body",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3eZV28N",
+  "editorsPick": false,
+  "group": "AliExpress picks"
+ },
+ {
+  "id": "kemei-km-032-trimmer",
+  "brand": "Kemei",
+  "title": "KM-032 Hair and Beard Trimmer",
+  "description": "Hair and beard trimmer.",
+  "category": "Men's Grooming",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c4cSdoqD",
+  "editorsPick": false,
+  "group": "AliExpress picks"
+ },
+ {
+  "id": "salmon-dna-serum",
+  "brand": "AliExpress",
+  "title": "Salmon DNA Serum",
+  "description": "Face serum.",
+  "category": "Skincare",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c4P3IR3P",
+  "editorsPick": false,
+  "group": "AliExpress picks"
+ },
+ {
+  "id": "ovw-makeup-brush-set",
+  "brand": "OVW",
+  "title": "Makeup Brush Set",
+  "description": "Makeup brush set.",
+  "category": "Makeup",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3STXyIt",
+  "editorsPick": false,
+  "group": "AliExpress picks"
+ },
+ {
+  "id": "collagen-overnight-mask",
+  "brand": "AliExpress",
+  "title": "Collagen Overnight Mask",
+  "description": "Overnight face mask.",
+  "category": "Skincare",
+  "affiliateLink": "https://s.click.aliexpress.com/e/_c3xhSzKH",
+  "editorsPick": false,
+  "group": "AliExpress picks"
  }
 ];
