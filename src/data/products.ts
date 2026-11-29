@@ -102,6 +102,17 @@ export const PRODUCTS: Product[] = [
   "image": "/products/calmlean.jpg"
  },
  {
+  "id": "hersolution",
+  "brand": "HerSolution",
+  "title": "HerSolution",
+  "description": "Women's wellness supplement.",
+  "category": "Healthy Eating & Supplements",
+  "affiliateLink": "https://www.hersolution.com/ct/981981",
+  "editorsPick": false,
+  "featured": true,
+  "image": "/products/hersolution.jpg"
+ },
+ {
   "id": "confitrol24",
   "brand": "Leading Edge Health",
   "title": "Confitrol24",
