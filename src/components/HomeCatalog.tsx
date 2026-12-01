@@ -4,7 +4,7 @@ import { Search, X } from 'lucide-react';
 import { Product } from '@/data/products';
 import ProductCard from '@/components/ProductCard';
 
-type Section = { name: string; id: string; items: Product[] };
+type Section = { name: string; id: string; items: Product[]; note?: string };
 
 const KEYWORDS: Record<string, string> = {
   'Skincare': 'skin face cream serum moisturizer cleanser',
@@ -15,6 +15,8 @@ const KEYWORDS: Record<string, string> = {
   'Fitness & Movement': 'fitness workout gym exercise',
   'Pets': 'pet pets dog cat',
   'Gifts & Self-care': 'gift gifts self-care selfcare relax audio',
+  'Clothing': 'clothes clothing outfit set leggings hoodie',
+  'Perfumes': 'perfume fragrance cologne scent decant sample eau de parfum',
 };
 
 function haystack(p: Product) {
@@ -89,6 +91,7 @@ export default function HomeCatalog({ sections }: { sections: Section[] }) {
                 <h2 className="text-2xl md:text-3xl font-semibold">{s.name}</h2>
                 <span className="text-sm text-ink/60">{s.items.length}</span>
               </div>
+              {s.note && <p className="-mt-2 mb-5 text-sm text-ink/60">{s.note}</p>}
               <div className="grid gap-4 grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
                 {s.items.map((p) => <ProductCard key={p.id} product={p} compact />)}
               </div>

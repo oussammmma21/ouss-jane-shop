@@ -1,4 +1,4 @@
-export type Category = "Skincare" | "Makeup" | "Men's Grooming" | "Hair & Body" | "Fitness & Movement" | "Healthy Eating & Supplements" | "Pets" | "Gifts & Self-care" | "Clothing";
+export type Category = "Skincare" | "Makeup" | "Men's Grooming" | "Hair & Body" | "Fitness & Movement" | "Healthy Eating & Supplements" | "Pets" | "Gifts & Self-care" | "Clothing" | "Perfumes";
 
 export interface Product {
   id: string;
@@ -20,7 +20,7 @@ export interface Product {
 
 export const ALIEXPRESS_GROUP = 'AliExpress picks';
 
-export const CATEGORIES: ('All' | Category)[] = ['All', "Skincare", "Makeup", "Men's Grooming", "Hair & Body", "Fitness & Movement", "Healthy Eating & Supplements", "Pets", "Gifts & Self-care", "Clothing"];
+export const CATEGORIES: ('All' | Category)[] = ['All', "Skincare", "Makeup", "Men's Grooming", "Hair & Body", "Fitness & Movement", "Healthy Eating & Supplements", "Pets", "Gifts & Self-care", "Clothing", "Perfumes"];
 
 // Real, existing products. Links stay empty until affiliate links are provided.
 export const PRODUCTS: Product[] = [
@@ -886,6 +886,116 @@ export const PRODUCTS: Product[] = [
   "category": "Gifts & Self-care",
   "affiliateLink": "",
   "editorsPick": false
+ },
+ {
+  "id": "pf-parfums-de-marly-delina",
+  "brand": "Parfums de Marly",
+  "title": "Delina",
+  "description": "Floral eau de parfum, available as a decant sample.",
+  "category": "Perfumes",
+  "affiliateLink": "https://10ml.com/perfumes/parfums-de-marly-delina?ref=oussjane",
+  "editorsPick": false,
+  "group": "10ML",
+  "image": "/products/pf-parfums-de-marly-delina.jpg"
+ },
+ {
+  "id": "pf-amouage-love-hibiscus",
+  "brand": "Amouage",
+  "title": "Love Hibiscus",
+  "description": "Floral eau de parfum, available as a decant sample.",
+  "category": "Perfumes",
+  "affiliateLink": "https://10ml.com/perfumes/amouage-love-hibiscus?ref=oussjane",
+  "editorsPick": false,
+  "group": "10ML",
+  "image": "/products/pf-amouage-love-hibiscus.jpg"
+ },
+ {
+  "id": "pf-tom-ford-lost-cherry",
+  "brand": "Tom Ford",
+  "title": "Lost Cherry",
+  "description": "Cherry and almond eau de parfum, available as a decant sample.",
+  "category": "Perfumes",
+  "affiliateLink": "https://10ml.com/perfumes/tom-ford-lost-cherry?ref=oussjane",
+  "editorsPick": false,
+  "group": "10ML",
+  "image": "/products/pf-tom-ford-lost-cherry.jpg"
+ },
+ {
+  "id": "pf-tom-ford-tobacco-vanille",
+  "brand": "Tom Ford",
+  "title": "Tobacco Vanille",
+  "description": "Tobacco and vanilla eau de parfum, available as a decant sample.",
+  "category": "Perfumes",
+  "affiliateLink": "https://10ml.com/perfumes/tom-ford-tobacco-vanille?ref=oussjane",
+  "editorsPick": false,
+  "group": "10ML",
+  "image": "/products/pf-tom-ford-tobacco-vanille.jpg"
+ },
+ {
+  "id": "pf-creed-aventus",
+  "brand": "Creed",
+  "title": "Aventus",
+  "description": "Fruity and smoky eau de parfum, available as a decant sample.",
+  "category": "Perfumes",
+  "affiliateLink": "https://10ml.com/perfumes/creed-aventus?ref=oussjane",
+  "editorsPick": false,
+  "group": "10ML",
+  "image": "/products/pf-creed-aventus.jpg"
+ },
+ {
+  "id": "pf-dior-sauvage",
+  "brand": "Dior",
+  "title": "Sauvage",
+  "description": "Men's fragrance, available as a decant sample.",
+  "category": "Perfumes",
+  "affiliateLink": "https://10ml.com/perfumes/dior-sauvage?ref=oussjane",
+  "editorsPick": false,
+  "group": "10ML",
+  "image": "/products/pf-dior-sauvage.jpg"
+ },
+ {
+  "id": "pf-hermes-terre-dhermes",
+  "brand": "Hermès",
+  "title": "Terre d'Hermès",
+  "description": "Citrus and mineral fragrance, available as a decant sample.",
+  "category": "Perfumes",
+  "affiliateLink": "https://10ml.com/perfumes/hermes-terre-dhermes?ref=oussjane",
+  "editorsPick": false,
+  "group": "10ML",
+  "image": "/products/pf-hermes-terre-dhermes.jpg"
+ },
+ {
+  "id": "pf-maison-francis-kurkdjian-baccarat-rouge-540-extrait",
+  "brand": "Maison Francis Kurkdjian",
+  "title": "Baccarat Rouge 540 Extrait",
+  "description": "Extrait de parfum, available as a decant sample.",
+  "category": "Perfumes",
+  "affiliateLink": "https://10ml.com/perfumes/maison-francis-kurkdjian-baccarat-rouge-540-extrait?ref=oussjane",
+  "editorsPick": false,
+  "group": "10ML",
+  "image": "/products/pf-maison-francis-kurkdjian-baccarat-rouge-540-extrait.jpg"
+ },
+ {
+  "id": "pf-frederic-malle-portrait-of-a-lady",
+  "brand": "Frédéric Malle",
+  "title": "Portrait of a Lady",
+  "description": "Rose and spice eau de parfum, available as a decant sample.",
+  "category": "Perfumes",
+  "affiliateLink": "https://10ml.com/perfumes/frederic-malle-portrait-of-a-lady?ref=oussjane",
+  "editorsPick": false,
+  "group": "10ML",
+  "image": "/products/pf-frederic-malle-portrait-of-a-lady.jpg"
+ },
+ {
+  "id": "pf-giorgio-armani-stronger-with-you-intensely",
+  "brand": "Giorgio Armani",
+  "title": "Stronger With You Intensely",
+  "description": "Men's fragrance, available as a decant sample.",
+  "category": "Perfumes",
+  "affiliateLink": "https://10ml.com/perfumes/giorgio-armani-stronger-with-you-intensely?ref=oussjane",
+  "editorsPick": false,
+  "group": "10ML",
+  "image": "/products/pf-giorgio-armani-stronger-with-you-intensely.jpg"
  }
 ];
 
@@ -899,6 +1009,7 @@ const PLACEHOLDERS: Record<Category, string> = {
   'Pets': 'pets',
   'Gifts & Self-care': 'gifts',
   'Clothing': 'clothing',
+  'Perfumes': 'perfumes',
 };
 
 /** Real photo if set, otherwise a clean generic category placeholder. */
@@ -906,7 +1017,7 @@ export function productImage(p: Product): string {
   return p.image ?? `/placeholders/${PLACEHOLDERS[p.category]}.svg`;
 }
 
-export const SECTION_ORDER: Category[] = ['Skincare', 'Makeup', 'Clothing', "Men's Grooming", 'Hair & Body', 'Healthy Eating & Supplements', 'Fitness & Movement', 'Pets', 'Gifts & Self-care'];
+export const SECTION_ORDER: Category[] = ['Skincare', 'Makeup', 'Clothing', 'Perfumes', "Men's Grooming", 'Hair & Body', 'Healthy Eating & Supplements', 'Fitness & Movement', 'Pets', 'Gifts & Self-care'];
 
 export function slugify(c: string): string {
   return c.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

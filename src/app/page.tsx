@@ -3,7 +3,7 @@ import { ALIEXPRESS_GROUP, PRODUCTS, SECTION_ORDER, slugify } from '@/data/produ
 import HomeCatalog from '@/components/HomeCatalog';
 
 export default function Home() {
-  const sections: { name: string; id: string; items: typeof PRODUCTS }[] = SECTION_ORDER.map((c) => {
+  const sections: { name: string; id: string; items: typeof PRODUCTS; note?: string }[] = SECTION_ORDER.map((c) => {
     const items = PRODUCTS.filter((p) => p.category === c && p.affiliateLink);
     // AliExpress and ClickBank items lead, interleaved; the rest follow in their existing order
     const ae = items.filter((p) => p.group === ALIEXPRESS_GROUP);
@@ -11,7 +11,7 @@ export default function Home() {
     const lead: typeof items = [];
     for (let i = 0; i < Math.max(ae.length, cb.length); i++) { if (ae[i]) lead.push(ae[i]); if (cb[i]) lead.push(cb[i]); }
     const sorted = [...lead, ...items.filter((p) => !lead.includes(p))];
-    return { name: c, id: slugify(c), items: sorted };
+    return { name: c, id: slugify(c), items: sorted, note: c === 'Perfumes' ? 'Perfume decants and samples from 10ML. These are affiliate links: we may earn a commission if you buy through them, at no extra cost to you.' : undefined };
   }).filter((s) => s.items.length > 0);
   const soon = PRODUCTS.filter((p) => !p.affiliateLink);
   if (soon.length) sections.push({ name: 'Coming soon', id: 'coming-soon', items: soon });
