@@ -20,6 +20,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <script type="text/javascript" src="http://classic.avantlink.com/affiliate_app_confirm.php?mode=js&authResponse=49fc3d7f8690500ca3564111693bb9e57a1f6fa8"></script>
       </head>
       <body className={`${sans.variable} ${serif.variable} antialiased min-h-screen flex flex-col`}>
+        {/* TEMP: AvantLink verification, remove once verified */}
+        <div hidden dangerouslySetInnerHTML={{ __html: '<!-- http://classic.avantlink.com/affiliate_app_confirm.php?mode=js&authResponse=49fc3d7f8690500ca3564111693bb9e57a1f6fa8 --><script type="text/javascript" src="http://classic.avantlink.com/affiliate_app_confirm.php?mode=js&authResponse=49fc3d7f8690500ca3564111693bb9e57a1f6fa8"></script>' }} />
         <Navbar />
         <main className="flex-grow">{children}</main>
         <Footer />
