@@ -45,7 +45,7 @@ export default function ProductCard({ product, compact = false }: { product: Pro
         <span className="absolute top-6 left-6 z-10 rounded-full bg-blush text-ink text-xs font-bold px-3 py-1 shadow">Editor&apos;s pick</span>
       )}
       <Link href={`/product/${product.id}`} aria-label={product.title}>
-        <img src={productImage(product)} alt={product.title} loading="lazy" className={imgCls} />
+        <img src={productImage(product)} alt={product.title} className={imgCls} />
       </Link>
       <div className={`${compact ? 'pt-3' : 'pt-4'} flex-1 flex flex-col`}>
         {!compact && <p className="text-xs font-semibold text-sage uppercase tracking-wide">{product.category}</p>}
