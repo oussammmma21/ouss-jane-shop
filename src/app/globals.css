@@ -9,6 +9,9 @@
   --color-violet-dark: #1e1b4b;
   --color-blush: #fbbf24;
   --color-ink: #0f172a;
+}
+
+@theme inline {
   --font-serif: var(--font-serif-var), Georgia, serif;
   --font-sans: var(--font-sans-var), system-ui, sans-serif;
 }
