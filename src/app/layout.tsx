@@ -15,9 +15,10 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="en">
+    <html lang="en" suppressHydrationWarning>
       <body className={`${sans.variable} ${serif.variable} antialiased min-h-screen flex flex-col`}>
         <div hidden dangerouslySetInnerHTML={{ __html: "<meta name='impact-site-verification' value='e4a87c4b-51dc-4fb7-ab08-a7ac1ae0356c'>" }} />
+        <script dangerouslySetInnerHTML={{ __html: "try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}" }} />
         <Navbar />
         <main className="flex-grow">{children}</main>
         <Footer />

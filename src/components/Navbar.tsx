@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import { Leaf } from 'lucide-react';
+import ThemeToggle from '@/components/ThemeToggle';
 
 const links = [
   { href: '/shop', label: 'Shop' },
@@ -19,6 +20,7 @@ export default function Navbar() {
           {links.map((l) => (
             <Link key={l.href} href={l.href} className="hover:text-sage transition-colors">{l.label}</Link>
           ))}
+          <ThemeToggle />
         </nav>
       </div>
     </header>

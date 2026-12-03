@@ -1,6 +1,6 @@
 @import "tailwindcss";
 
-@theme inline {
+@theme {
   --color-cream: #f6f8fb;
   --color-sand: #e4eaf3;
   --color-sage: #0f766e;
@@ -13,6 +13,25 @@
   --font-sans: var(--font-sans-var), system-ui, sans-serif;
 }
 
+@custom-variant dark (&:where(.dark, .dark *));
+
+.dark {
+  color-scheme: dark;
+  --color-cream: #0b1120;
+  --color-sand: #243047;
+  --color-sage: #2dd4bf;
+  --color-sage-dark: #5eead4;
+  --color-violet: #a5b4fc;
+  --color-ink: #e5e9f2;
+}
+.dark :not(img).bg-white { background-color: #131c2e; }
+.dark .bg-white\/95 { background-color: rgb(19 28 46 / 0.95); }
+.dark img.bg-white { background-color: #ffffff; }
+.dark .bg-sage { color: #06261f; }
+.dark a.bg-sage, .dark a.bg-sage:hover { color: #04201a; }
+
+
 html { scroll-behavior: smooth; }
 body { background: var(--color-cream); color: var(--color-ink); font-family: var(--font-sans); }
 h1, h2, h3 { font-family: var(--font-serif-var), Georgia, serif; }
+.dark section.bg-gradient-to-br.from-violet-dark { background-image: linear-gradient(to bottom right, #1e1b4b, #4338ca, #0f766e); }
