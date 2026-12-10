@@ -1,4 +1,4 @@
-export type Category = "Skincare" | "Makeup" | "Men's Grooming" | "Hair & Body" | "Fitness & Movement" | "Healthy Eating & Supplements" | "Pets" | "Gifts & Self-care" | "Clothing" | "Perfumes";
+export type Category = "Skincare" | "Makeup" | "Men's Grooming" | "Hair & Body" | "Fitness & Movement" | "Healthy Eating & Supplements" | "Pets" | "Gifts & Self-care" | "Clothing" | "Perfumes" | "Home & Seasonal Decor";
 
 export interface Product {
   id: string;
@@ -14,13 +14,19 @@ export interface Product {
   group?: string;
   /** Optional product photo path under /public. */
   image?: string;
+  /** Extra gallery photos shown on the product page. */
+  images?: string[];
+  /** Optional plain price text, only when provided by the owner. */
+  price?: string;
+  /** Optional plain shipping note. */
+  shipping?: string;
   /** Shown in the homepage feature section. */
   featured?: boolean;
 }
 
 export const ALIEXPRESS_GROUP = 'AliExpress picks';
 
-export const CATEGORIES: ('All' | Category)[] = ['All', "Skincare", "Makeup", "Men's Grooming", "Hair & Body", "Fitness & Movement", "Healthy Eating & Supplements", "Pets", "Gifts & Self-care", "Clothing", "Perfumes"];
+export const CATEGORIES: ('All' | Category)[] = ['All', "Skincare", "Makeup", "Men's Grooming", "Hair & Body", "Fitness & Movement", "Healthy Eating & Supplements", "Pets", "Gifts & Self-care", "Clothing", "Perfumes", "Home & Seasonal Decor"];
 
 // Real, existing products. Links stay empty until affiliate links are provided.
 export const PRODUCTS: Product[] = [
@@ -814,6 +820,24 @@ export const PRODUCTS: Product[] = [
   "editorsPick": false,
   "group": "10ML",
   "image": "/products/pf-giorgio-armani-stronger-with-you-intensely.jpg"
+ },
+ {
+  "id": "xmas-velvet-bows-8-pack",
+  "brand": "AliExpress",
+  "title": "8 Pack Christmas Red Velvet Bows, 26 x 10 in",
+  "description": "Eight long red velvet bows for a tree, a wreath, a staircase or gift wrap. Soft velvet, pre-tied, with bendable tails so they hold their shape.",
+  "category": "Home & Seasonal Decor",
+  "affiliateLink": "https://s.click.aliexpress.com/deep_link.htm?aff_short_key=_c3PowYm1&dl_target_url=https%3A%2F%2Fwww.aliexpress.com%2Fitem%2F1005013002389154.html",
+  "editorsPick": false,
+  "group": "AliExpress picks",
+  "image": "/products/xmas-velvet-bows-1.jpg",
+  "images": [
+   "/products/xmas-velvet-bows-1.jpg",
+   "/products/xmas-velvet-bows-2.jpg",
+   "/products/xmas-velvet-bows-3.jpg"
+  ],
+  "price": "$13.08",
+  "shipping": "Ships from the United States, delivery in about 3 days. US delivery only."
  }
 ];
 
@@ -828,6 +852,7 @@ const PLACEHOLDERS: Record<Category, string> = {
   'Gifts & Self-care': 'gifts',
   'Clothing': 'clothing',
   'Perfumes': 'perfumes',
+  'Home & Seasonal Decor': 'home-decor',
 };
 
 /** Real photo if set, otherwise a clean generic category placeholder. */
@@ -835,7 +860,7 @@ export function productImage(p: Product): string {
   return p.image ?? `/placeholders/${PLACEHOLDERS[p.category]}.svg`;
 }
 
-export const SECTION_ORDER: Category[] = ['Skincare', 'Makeup', 'Clothing', 'Perfumes', "Men's Grooming", 'Hair & Body', 'Healthy Eating & Supplements', 'Fitness & Movement', 'Pets', 'Gifts & Self-care'];
+export const SECTION_ORDER: Category[] = ['Skincare', 'Makeup', 'Clothing', 'Perfumes', "Men's Grooming", 'Hair & Body', 'Healthy Eating & Supplements', 'Fitness & Movement', 'Pets', 'Gifts & Self-care', 'Home & Seasonal Decor'];
 
 export function slugify(c: string): string {
   return c.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

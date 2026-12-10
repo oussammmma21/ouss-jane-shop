@@ -20,12 +20,23 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
         <ArrowLeft className="w-4 h-4" /> Back to shop
       </Link>
       <div className="mt-8 grid gap-10 md:grid-cols-2 items-start">
-        <img src={productImage(product)} alt={product.title} className={`w-full h-[28rem] rounded-2xl bg-white ${product.image ? 'object-contain' : 'object-cover'}`} />
+        <div>
+          <img src={productImage(product)} alt={product.title} className={`w-full h-[28rem] rounded-2xl bg-white ${product.image ? 'object-contain' : 'object-cover'}`} />
+          {product.images && product.images.length > 1 && (
+            <div className="mt-3 grid grid-cols-3 gap-3">
+              {product.images.map((src, i) => (
+                <img key={src} src={src} alt={`${product.title}, photo ${i + 1}`} className="w-full h-32 rounded-xl bg-white object-contain border border-sand" />
+              ))}
+            </div>
+          )}
+        </div>
         <div>
           <p className="text-xs font-medium text-sage uppercase tracking-wide">{product.category}</p>
           <p className="mt-2 text-ink/60 font-medium">{product.brand}</p>
           <h1 className="text-3xl md:text-4xl font-semibold">{product.title}</h1>
+          {product.price && <p className="mt-3 text-2xl font-semibold">{product.price}</p>}
           <p className="mt-4 text-ink/75">{product.description}</p>
+          {product.shipping && <p className="mt-3 text-sm text-ink/75"><span className="font-semibold">Shipping:</span> {product.shipping}</p>}
           <div className="mt-8">
             {live ? (
               <a href={product.affiliateLink} target="_blank" rel="sponsored noopener" className="inline-block rounded-full bg-sage hover:bg-sage-dark text-white font-medium px-8 py-3.5 transition-colors">

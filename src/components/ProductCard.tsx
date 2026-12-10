@@ -1,5 +1,5 @@
 import Link from 'next/link';
-import { Sparkles, Palette, Scissors, Shield, Dumbbell, Apple, PawPrint, Gift, Shirt, Droplets, ArrowRight } from 'lucide-react';
+import { Sparkles, Palette, Scissors, Shield, Dumbbell, Apple, PawPrint, Gift, Shirt, Droplets, Home, ArrowRight } from 'lucide-react';
 import { Product, Category, productImage } from '@/data/products';
 
 const ICONS: Record<Category, typeof Sparkles> = {
@@ -13,6 +13,7 @@ const ICONS: Record<Category, typeof Sparkles> = {
   'Gifts & Self-care': Gift,
   'Clothing': Shirt,
   'Perfumes': Droplets,
+  'Home & Seasonal Decor': Home,
 };
 const TINTS: Record<Category, string> = {
   'Skincare': 'bg-gradient-to-br from-[#22d3ee] to-[#2563eb] text-white',
@@ -25,6 +26,7 @@ const TINTS: Record<Category, string> = {
   'Gifts & Self-care': 'bg-gradient-to-br from-[#a855f7] to-[#5b21b6] text-white',
   'Clothing': 'bg-gradient-to-br from-[#14b8a6] to-[#4338ca] text-white',
   'Perfumes': 'bg-gradient-to-br from-[#a855f7] to-[#0f766e] text-white',
+  'Home & Seasonal Decor': 'bg-gradient-to-br from-[#ef4444] to-[#0f766e] text-white',
 };
 
 export function ProductIcon({ category, size = 'h-28' }: { category: Category; size?: string }) {
@@ -54,6 +56,7 @@ export default function ProductCard({ product, compact = false }: { product: Pro
           <Link href={`/product/${product.id}`} className="hover:text-sage">{product.title}</Link>
         </h3>
         <p className="mt-1.5 text-sm text-ink/70 flex-1">{product.description}</p>
+        {product.price && <p className="mt-2 text-sm font-semibold">{product.price}</p>}
         <div className="mt-3 flex items-center justify-between gap-2">
           <Link href={`/product/${product.id}`} className="text-sm font-semibold text-violet inline-flex items-center gap-1 hover:underline">
             Details <ArrowRight className="w-4 h-4" />
