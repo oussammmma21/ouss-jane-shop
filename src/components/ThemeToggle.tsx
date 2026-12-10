@@ -12,7 +12,7 @@ export default function ThemeToggle() {
     try { localStorage.setItem('theme', next ? 'dark' : 'light'); } catch {}
   };
   return (
-    <button onClick={toggle} aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'} className="w-9 h-9 rounded-full border border-sand flex items-center justify-center hover:text-sage transition-colors">
+    <button onClick={toggle} aria-label={dark ? 'Switch to light mode' : 'Switch to dark mode'} className="w-9 h-9 shrink-0 rounded-full border border-sand flex items-center justify-center hover:text-sage transition-colors">
       {dark ? <Sun className="w-4 h-4" /> : <Moon className="w-4 h-4" />}
     </button>
   );
