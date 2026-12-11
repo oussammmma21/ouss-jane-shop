@@ -201,7 +201,7 @@ export const PRODUCTS: Product[] = [
   "title": "ProDentim",
   "description": "Oral health probiotic candy.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.prodentim.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=PRODENTIM",
   "editorsPick": false,
   "image": "/products/cb-prodentim.jpg",
   "featured": true
@@ -212,7 +212,7 @@ export const PRODUCTS: Product[] = [
   "title": "Java Burn 2.0",
   "description": "Supplement taken with coffee.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.javaburn.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=JAVABURN",
   "editorsPick": false,
   "image": "/products/cb-java-burn.jpg",
   "featured": true
@@ -223,7 +223,7 @@ export const PRODUCTS: Product[] = [
   "title": "Gluco6",
   "description": "Blood sugar support supplement.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.gluco6.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=GLUCO6",
   "editorsPick": false,
   "image": "/products/cb-gluco6.jpg",
   "featured": true
@@ -234,7 +234,7 @@ export const PRODUCTS: Product[] = [
   "title": "Metabo Drops",
   "description": "Liquid supplement drops.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.metabodrop.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=METABODROP",
   "editorsPick": false,
   "featured": true
  },
@@ -244,7 +244,7 @@ export const PRODUCTS: Product[] = [
   "title": "Finessa",
   "description": "Digestive health support powder.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.finessa.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=FINESSA",
   "editorsPick": false,
   "image": "/products/cb-finessa.jpg",
   "featured": true
@@ -255,7 +255,7 @@ export const PRODUCTS: Product[] = [
   "title": "Ikaria Lean Belly Juice",
   "description": "Superfood drink mix.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.lbjuice.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=LBJUICE",
   "editorsPick": false,
   "image": "/products/cb-ikaria-juice.jpg",
   "featured": true
@@ -266,7 +266,7 @@ export const PRODUCTS: Product[] = [
   "title": "Joint Genesis",
   "description": "Joint support supplement capsules.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.jointgen.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=JOINTGEN",
   "editorsPick": false,
   "image": "/products/cb-joint-genesis.jpg",
   "featured": true
@@ -277,7 +277,7 @@ export const PRODUCTS: Product[] = [
   "title": "Phytomem One",
   "description": "Memory and focus support supplement.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.phytomem.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=PHYTOMEM",
   "editorsPick": false,
   "image": "/products/cb-phytomem-one.jpg",
   "featured": true
@@ -288,7 +288,7 @@ export const PRODUCTS: Product[] = [
   "title": "The Brain Song",
   "description": "Audio listening program.",
   "category": "Gifts & Self-care",
-  "affiliateLink": "https://crislos411.brainsongx.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=BRAINSONGX",
   "editorsPick": false,
   "image": "/products/cb-brain-song.jpg",
   "featured": true
@@ -299,7 +299,7 @@ export const PRODUCTS: Product[] = [
   "title": "The Memory Wave",
   "description": "Audio listening program.",
   "category": "Gifts & Self-care",
-  "affiliateLink": "https://crislos411.memoryw.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=MEMORYW",
   "editorsPick": false,
   "image": "/products/cb-memory-wave.jpg",
   "featured": true
@@ -310,7 +310,7 @@ export const PRODUCTS: Product[] = [
   "title": "Neura",
   "description": "Memory and clarity support supplement.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.neurasupp.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=NEURASUPP",
   "editorsPick": false,
   "image": "/products/cb-neura.jpg",
   "featured": true
@@ -321,7 +321,7 @@ export const PRODUCTS: Product[] = [
   "title": "NeuroPrime",
   "description": "Brain support supplement drops.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.neuroprime.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=NEUROPRIME",
   "editorsPick": false,
   "image": "/products/cb-neuroprime.jpg",
   "featured": true
@@ -332,7 +332,7 @@ export const PRODUCTS: Product[] = [
   "title": "Pineal Guardian X",
   "description": "Dietary supplement drops.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.pgrdnvip.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=PGRDNVIP",
   "editorsPick": false,
   "image": "/products/cb-pineal-guardian-x.jpg",
   "featured": true
@@ -343,7 +343,7 @@ export const PRODUCTS: Product[] = [
   "title": "Audifort",
   "description": "Hearing support supplement drops.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.audifort.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=AUDIFORT",
   "editorsPick": false,
   "image": "/products/cb-audifort.jpg",
   "featured": true
@@ -354,7 +354,7 @@ export const PRODUCTS: Product[] = [
   "title": "iGenics",
   "description": "Vision support supplement.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.sciencegen.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=SCIENCEGEN",
   "editorsPick": false,
   "image": "/products/cb-igenics.jpg",
   "featured": true
@@ -365,7 +365,7 @@ export const PRODUCTS: Product[] = [
   "title": "VisiFlora",
   "description": "Vision support supplement.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.visiflora.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=VISIFLORA",
   "editorsPick": false,
   "image": "/products/cb-visiflora.jpg",
   "featured": true
@@ -376,7 +376,7 @@ export const PRODUCTS: Product[] = [
   "title": "ProstaVive",
   "description": "Prostate support supplement for men.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.provive.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=PROVIVE",
   "editorsPick": false,
   "image": "/products/cb-prostavive.jpg",
   "featured": true
@@ -387,7 +387,7 @@ export const PRODUCTS: Product[] = [
   "title": "TitanFlow",
   "description": "Prostate support supplement capsules for men.",
   "category": "Healthy Eating & Supplements",
-  "affiliateLink": "https://crislos411.titanflow.hop.clickbank.net",
+  "affiliateLink": "https://hop.clickbank.net/?affiliate=crislos411&vendor=TITANFLOW",
   "editorsPick": false,
   "image": "/products/cb-titanflow.jpg",
   "featured": true
