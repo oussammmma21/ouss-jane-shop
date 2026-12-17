@@ -39,7 +39,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
           {product.shipping && <p className="mt-3 text-sm text-ink/75"><span className="font-semibold">Shipping:</span> {product.shipping}</p>}
           <div className="mt-8">
             {live ? (
-              <a href={product.affiliateLink} target="_blank" rel="sponsored noopener" className="inline-block rounded-full bg-sage hover:bg-sage-dark text-white font-medium px-8 py-3.5 transition-colors">
+              <a href={product.affiliateLink} target="_blank" rel="sponsored noopener" data-oj="offer" data-pid={product.id} className="inline-block rounded-full bg-sage hover:bg-sage-dark text-white font-medium px-8 py-3.5 transition-colors">
                 View offer on the seller&apos;s site
               </a>
             ) : (
