@@ -45,7 +45,7 @@ export default async function ProductPage({ params }: { params: Promise<{ id: st
             ) : (
               <span className="inline-block rounded-full bg-sand text-ink/60 font-medium px-8 py-3.5">Link coming soon</span>
             )}
-            {product.category === 'Healthy Eating & Supplements' && <p className="mt-3 text-xs text-ink/60">Not medical advice, talk to your doctor before starting any supplement.</p>}
+            {product.category === 'Supplements' && <p className="mt-3 text-xs text-ink/60">Not medical advice, talk to your doctor before starting any supplement.</p>}
           </div>
         </div>
       </div>

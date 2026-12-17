@@ -7,17 +7,9 @@ import ProductCard from '@/components/ProductCard';
 type Section = { name: string; id: string; items: Product[]; note?: string };
 
 const KEYWORDS: Record<string, string> = {
-  'Skincare': 'skin face cream serum moisturizer cleanser',
-  'Makeup': 'make-up cosmetics beauty lipstick eyes lips',
-  "Men's Grooming": 'men man beard shave grooming',
-  'Hair & Body': 'hair body shampoo care',
-  'Healthy Eating & Supplements': 'supplement supplements vitamin vitamins health wellness capsules drops tablets powder',
-  'Fitness & Movement': 'fitness workout gym exercise',
-  'Pets': 'pet pets dog cat',
-  'Gifts & Self-care': 'gift gifts self-care selfcare relax audio',
-  'Clothing': 'clothes clothing outfit set leggings hoodie',
-  'Home & Seasonal Decor': 'christmas holiday seasonal decor decoration bow bows velvet wreath tree ribbon',
-  'Perfumes': 'perfume fragrance cologne scent decant sample eau de parfum',
+  'Beauty Tools': 'beauty tools skincare makeup lash lashes mascara lip nails hair roller gua sha led mask curler derma',
+  'Supplements': 'supplement supplements vitamin vitamins capsules tablets powder drops health wellness',
+  'Pets': 'pet pets dog cat puppy kitten bed feeder fountain brush bowl',
 };
 
 function haystack(p: Product) {

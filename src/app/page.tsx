@@ -11,7 +11,12 @@ export default function Home() {
     const lead: typeof items = [];
     for (let i = 0; i < Math.max(ae.length, cb.length); i++) { if (ae[i]) lead.push(ae[i]); if (cb[i]) lead.push(cb[i]); }
     const sorted = [...lead, ...items.filter((p) => !lead.includes(p))];
-    return { name: c, id: slugify(c), items: sorted, note: c === 'Perfumes' ? 'Perfume decants and samples from 10ML. These are affiliate links: we may earn a commission if you buy through them, at no extra cost to you.' : undefined };
+    const notes: Partial<Record<string, string>> = {
+      'Beauty Tools': "Prices are the seller's, checked on 17 December 2026, and they change often.",
+      'Supplements': "Prices are the seller's, checked on 17 December 2026, and they change often.",
+      'Pets': "Prices are the seller's, checked on 17 December 2026, and they change often.",
+    };
+    return { name: c, id: slugify(c), items: sorted, note: notes[c] };
   }).filter((s) => s.items.length > 0);
   const soon = PRODUCTS.filter((p) => !p.affiliateLink);
   if (soon.length) sections.push({ name: 'Coming soon', id: 'coming-soon', items: soon });
@@ -22,7 +27,7 @@ export default function Home() {
         <div className="max-w-6xl mx-auto px-5 py-12 md:py-16 text-center">
           <h1 className="text-3xl md:text-5xl font-semibold leading-tight max-w-3xl mx-auto">Look good, feel good</h1>
           <p className="mt-3 text-white/85 max-w-2xl mx-auto">
-            Skincare, makeup, grooming, supplements and more. Pick a section and tap View offer.
+            Beauty tools, supplements and pet picks. Pick a section and tap View offer.
           </p>
         </div>
       </section>
