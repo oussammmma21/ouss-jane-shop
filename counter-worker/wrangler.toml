@@ -1,0 +1,8 @@
+name = "oj-counter"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "oj-counter"
+database_id = "9d0fc91c-ea01-4ebe-9315-4abe6adde8f1"
