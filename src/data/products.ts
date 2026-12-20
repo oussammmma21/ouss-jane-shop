@@ -339,6 +339,7 @@ export const PRODUCTS: Product[] = [
  "description": "Online store for fashion, shoes and beauty.",
  "category": "Gulf",
  "affiliateLink": "https://www.namshi.com/",
+ "image": "/brands/namshi.svg",
  "offer": "5% cashback with code NMS63",
  "code": "NMS63",
  "countries": ["Saudi Arabia", "UAE"]
@@ -350,6 +351,7 @@ export const PRODUCTS: Product[] = [
  "description": "Beauty and skincare store.",
  "category": "Gulf",
  "affiliateLink": "https://www.thebodyshop.ae/",
+ "image": "/brands/thebodyshop.svg",
  "offer": "10% off sitewide with code AB143",
  "code": "AB143",
  "countries": ["Saudi Arabia", "UAE"]
