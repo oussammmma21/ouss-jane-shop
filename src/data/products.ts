@@ -355,6 +355,19 @@ export const PRODUCTS: Product[] = [
  "offer": "10% off sitewide with code AB143",
  "code": "AB143",
  "countries": ["Saudi Arabia", "UAE"]
+},
+{
+ "id": "gulf-bs-vitamin-c-serum",
+ "brand": "The Body Shop",
+ "title": "Vitamin C Glow Revealing Serum",
+ "description": "Vitamin C face serum.",
+ "category": "Gulf",
+ "affiliateLink": "https://thebodyshop.ae/products/vitamin-c-glow-revealing-serum",
+ "image": "/products/bs-vitamin-c-serum.jpg",
+ "price": "AED 149",
+ "offer": "10% off with code AB143",
+ "code": "AB143",
+ "countries": ["Saudi Arabia", "UAE"]
 }
 ];
 
