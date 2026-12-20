@@ -1,4 +1,4 @@
-export type Category = "Beauty Tools" | "Supplements" | "Pets";
+export type Category = "Beauty Tools" | "Supplements" | "Pets" | "Gulf";
 
 export interface Product {
   id: string;
@@ -20,13 +20,19 @@ export interface Product {
   price?: string;
   /** Optional plain shipping note. */
   shipping?: string;
+  /** Coupon offer line, e.g. "5% cashback with code NMS63". Tracking is by code, not a link. */
+  offer?: string;
+  /** Coupon code the visitor types at the seller's own checkout. */
+  code?: string;
+  /** Countries where the coupon works. */
+  countries?: string[];
   /** Shown in the homepage feature section. */
   featured?: boolean;
 }
 
 export const ALIEXPRESS_GROUP = 'AliExpress picks';
 
-export const CATEGORIES: ('All' | Category)[] = ['All', "Beauty Tools", "Supplements", "Pets"];
+export const CATEGORIES: ('All' | Category)[] = ['All', "Beauty Tools", "Supplements", "Pets", "Gulf"];
 
 // Real, existing products. Links stay empty until affiliate links are provided.
 export const PRODUCTS: Product[] = [
@@ -325,6 +331,28 @@ export const PRODUCTS: Product[] = [
  "price": "From $4.44",
  "shipping": "Ships from AliExpress, usually 1 to 3 weeks.",
  "group": "AliExpress picks"
+},
+{
+ "id": "gulf-namshi",
+ "brand": "Namshi",
+ "title": "Namshi",
+ "description": "Online store for fashion, shoes and beauty.",
+ "category": "Gulf",
+ "affiliateLink": "https://www.namshi.com/",
+ "offer": "5% cashback with code NMS63",
+ "code": "NMS63",
+ "countries": ["Saudi Arabia", "UAE"]
+},
+{
+ "id": "gulf-the-body-shop",
+ "brand": "The Body Shop",
+ "title": "The Body Shop",
+ "description": "Beauty and skincare store.",
+ "category": "Gulf",
+ "affiliateLink": "https://www.thebodyshop.ae/",
+ "offer": "10% off sitewide with code AB143",
+ "code": "AB143",
+ "countries": ["Saudi Arabia", "UAE"]
 }
 ];
 
@@ -332,6 +360,7 @@ const PLACEHOLDERS: Record<Category, string> = {
   'Beauty Tools': 'makeup',
   'Supplements': 'healthy-eating',
   'Pets': 'pets',
+  'Gulf': 'gulf',
 };
 
 /** Real photo if set, otherwise a clean generic category placeholder. */
@@ -339,7 +368,7 @@ export function productImage(p: Product): string {
   return p.image ?? `/placeholders/${PLACEHOLDERS[p.category]}.svg`;
 }
 
-export const SECTION_ORDER: Category[] = ['Beauty Tools', 'Supplements', 'Pets'];
+export const SECTION_ORDER: Category[] = ['Beauty Tools', 'Supplements', 'Pets', 'Gulf'];
 
 export function slugify(c: string): string {
   return c.toLowerCase().replace(/&/g, 'and').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');

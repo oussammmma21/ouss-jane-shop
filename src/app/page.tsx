@@ -15,6 +15,7 @@ export default function Home() {
       'Beauty Tools': "Prices are the seller's, checked on 17 December 2026, and they change often.",
       'Supplements': "Prices are the seller's, checked on 17 December 2026, and they change often.",
       'Pets': "Prices are the seller's, checked on 17 December 2026, and they change often.",
+      'Gulf': "Enter the code at the store's own checkout.",
     };
     return { name: c, id: slugify(c), items: sorted, note: notes[c] };
   }).filter((s) => s.items.length > 0);
