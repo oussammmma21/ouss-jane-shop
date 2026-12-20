@@ -368,6 +368,71 @@ export const PRODUCTS: Product[] = [
  "offer": "10% off with code AB143",
  "code": "AB143",
  "countries": ["Saudi Arabia", "UAE"]
+},
+{
+ "id": "gulf-bs-white-musk-shower-gel",
+ "brand": "The Body Shop",
+ "title": "White Musk® Shower Gel",
+ "description": "Shower gel.",
+ "category": "Gulf",
+ "affiliateLink": "https://thebodyshop.ae/products/white-musk-shower-gel",
+ "image": "/products/bs-white-musk-shower-gel.jpg",
+ "price": "AED 69",
+ "offer": "10% off with code AB143",
+ "code": "AB143",
+ "countries": ["Saudi Arabia", "UAE"]
+},
+{
+ "id": "gulf-bs-white-musk-deodorant",
+ "brand": "The Body Shop",
+ "title": "White Musk® Deodorant",
+ "description": "Roll-on deodorant.",
+ "category": "Gulf",
+ "affiliateLink": "https://thebodyshop.ae/products/white-musk-deodorant",
+ "image": "/products/bs-white-musk-deodorant.jpg",
+ "price": "AED 59",
+ "offer": "10% off with code AB143",
+ "code": "AB143",
+ "countries": ["Saudi Arabia", "UAE"]
+},
+{
+ "id": "gulf-bs-ginger-shampoo",
+ "brand": "The Body Shop",
+ "title": "Ginger Anti-dandruff Shampoo",
+ "description": "Anti-dandruff shampoo.",
+ "category": "Gulf",
+ "affiliateLink": "https://thebodyshop.ae/products/ginger-anti-dandruff-shampoo",
+ "image": "/products/bs-ginger-shampoo.jpg",
+ "price": "From AED 55",
+ "offer": "10% off with code AB143",
+ "code": "AB143",
+ "countries": ["Saudi Arabia", "UAE"]
+},
+{
+ "id": "gulf-bs-tea-tree-wash",
+ "brand": "The Body Shop",
+ "title": "Tea Tree Skin Clearing Facial Wash",
+ "description": "Facial wash.",
+ "category": "Gulf",
+ "affiliateLink": "https://thebodyshop.ae/products/tea-tree-skin-clearing-facial-wash",
+ "image": "/products/bs-tea-tree-wash.jpg",
+ "price": "AED 59",
+ "offer": "10% off with code AB143",
+ "code": "AB143",
+ "countries": ["Saudi Arabia", "UAE"]
+},
+{
+ "id": "gulf-bs-aloe-roll-on",
+ "brand": "The Body Shop",
+ "title": "Aloe Caring Roll-on Deodorant",
+ "description": "Roll-on deodorant.",
+ "category": "Gulf",
+ "affiliateLink": "https://thebodyshop.ae/products/aloe-caring-roll-on-deodorant-p170000",
+ "image": "/products/bs-aloe-roll-on.jpg",
+ "price": "AED 59",
+ "offer": "10% off with code AB143",
+ "code": "AB143",
+ "countries": ["Saudi Arabia", "UAE"]
 }
 ];
 
